@@ -44,7 +44,7 @@ This example makes no sense and is just a reference
             "personality": "stubborn"
           },
         ],
-        "next": [
+        "actions": [
           {
             "id": "chat.fail",
             "threshold": 0.0,
