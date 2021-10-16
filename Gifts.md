@@ -1,3 +1,4 @@
+# Gifts
 Gifts are defined via **gift types**. Each gift type contains a list of ids or tags (prefixed with a hashtag) with a base value.
 
 Then it contains a list of conditions that can increase or decrease this base value. The final value affects both hearts and mood change by a factor chosen in the config (default 0.25).
@@ -38,6 +39,7 @@ Example file:
 }
 ```
 
+# Conditions
 Here is the list of available conditions
 * `profession`, string
 * `age_group`, ("BABY", "TODDLER", "CHILD", "TEEN", "ADULT")
@@ -57,3 +59,9 @@ Here is the list of available conditions
 * `current_chore`, string
 * `item`, Ingredient
 * `tag`, string
+* `trait`, string
+
+# Tags
+When to use tags? Always then, when you do not refer to one specific item but to a type. E.g. for allergies.
+
+The second use case is mass items, where all satisfaction values are the same anyways. Better to extend by resource packs btw.
