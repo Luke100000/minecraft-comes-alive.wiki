@@ -48,7 +48,7 @@ For example:
 
 ```
 
-# Clothing
+# Hair
 Hair is similar. Inside your resource pack, make sure following files exist:
 
 `assets/[yourNamespace]/skins/hair/[gender]/[nr].png`
