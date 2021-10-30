@@ -65,8 +65,8 @@ This example makes no sense and is just a reference
 # Lang
 And here is the respective lang file.
 ```json
-"dialogue.test: "Hi!",
-"dialogue.test.chat: "chat",
+"dialogue.test": "Hi!",
+"dialogue.test.chat": "chat",
 "dialogue.chat.success": "Man, cookies and milk does sound delicious right now.",
 "dialogue.chat.fail": "Did you seriously just say that?",
 ```
