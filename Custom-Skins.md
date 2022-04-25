@@ -2,48 +2,48 @@
 MCA 7.0+ uses a new, layer-based skin system that allows combinations and genetics to work. Since the actual naked skin texture, as well as faces, are too hardcoded, you can only extend clothes and hairs.
 
 # Clothing
-Adding clothes is easy. Inside your resource pack, make sure following file exist:
+Adding clothes is easy. Inside your resource pack, make sure following files exist:
+(as of 7.3.0 this file structure became optional but it's recommended to stick to it)
 
 `assets/[yourNamespace]/skins/clothing/[type]/[gender]/[profession]/[nr].png`
 * `yourNamespace` is your pack id
-* `type` is either `normal` or `zombie`. I suggest using [my tools](https://github.com/Luke100000/minecraft-comes-alive/wiki/Tools) to automatically create zombified versions of your clothes.
+* `type` is either `normal` or `zombie`, and you should have both variants.
 * `gender` is either `male`, `female` or `neutral` if the clothes should be worn by both genders.
-* `profession` is the profession without namespace, e.g. `armorer`
-* `nr` is the number, starting by 0 (!), no skipping.
+* `profession` is the profession without namespace, e.g. `armorer` or `none`
+* `nr` is a number, starting by 0
 
-Skins are 64px by 64px Alex format files, only the clothes. The second layer is supported.
+Skins are 64px by 64px Steve format files, only the clothes. The second layer is supported.
 
 And inside your datapack:
 
 `data/[yourNamespace]/skins/clothing/[gender].json`
 
-The `.json` file contains a map of your skins, make sure the values match the textures available.
-Each profession (with namespace this time) has a map with the `count` of available skins (be careful, skins start with 0, common mistake) and an optional `chance` (can be used when a bunch of similar skins is imported to prevent flooding the existing pool).
+Gender is either male, female or neutral.
+The `.json` file contains a map of your skins, make sure the values match the textures available. Each skin can have additional settings.
+
+Settings:
+* `count` if set, a bulk of similar clothes are loaded. `%d` in the key will be replaced by the increasing number, starting from 0. Bulk clothes will never overwrite individual clothes.
+* `profession` the full identifier of the profession this clothing is limited to, or null if it's neutral (default null)
+* `chance` the weight this clothing will appear (default 1)
+* `exclude` exclude this clothing from randomly choosing it as it might be a special clothing (e.g. baby clothes).
+* `temperature` an indicator of the target temperature. Biomes have temperatures between freezing (-2) and hot (2) and will choose clothing appropriate to the temperature. If the temp mismatches by more than 2, it is not chosen.
 
 For example:
 ```json
 {
-  "minecraft:none": { "count": 1, "chance": 0.15 },
-  "minecraft:armorer": { "count": 5 },
-  "minecraft:butcher": { "count": 5 },
-  "minecraft:cartographer": { "count": 5 },
-  "minecraft:cleric": { "count": 5 },
-  "minecraft:farmer": { "count": 5 },
-  "minecraft:fisherman": { "count": 5 },
-  "minecraft:fletcher": { "count": 5 },
-  "minecraft:leatherworker": { "count": 5 },
-  "minecraft:librarian": { "count": 6 },
-  "minecraft:mason": { "count": 5 },
-  "minecraft:nitwit": { "count": 1 },
-  "minecraft:shepherd": { "count": 5 },
-  "minecraft:toolsmith": { "count": 5 },
-  "minecraft:weaponsmith": { "count": 5 },
-
-  "mca:baker": { "count": 5 },
-  "mca:miner": { "count": 5 },
-  "mca:archer": { "count": 5 },
-  "mca:guard": { "count": 5 },
-  "mca:child": { "count": 10 }
+  "mca:skins/clothing/normal/female/none/%d.png": {
+    "count": 10,
+    "profession": "minecraft:none",
+    "chance": 0.85
+  },
+  "mca:skins/clothing/normal/female/armorer/%d.png": {
+    "count": 5,
+    "profession": "minecraft:armorer"
+  },
+  "mca:skins/clothing/normal/female/armorer/5.png": {
+    "profession": "minecraft:armorer",
+    "temperature": 2
+  }
 }
 
 ```
@@ -52,8 +52,7 @@ For example:
 Hair is similar. Inside your resource pack, make sure following files exist:
 
 `assets/[yourNamespace]/skins/hair/[gender]/[nr].png`
-
-`assets/[yourNamespace]/skins/hair/[gender]/[nr]_overlay.png`
+`assets/[yourNamespace]/skins/hair/[gender]/[nr]_overlay.png` (optional)
 
 Hair is also a 64px by 64px file, the second layer is also supported. However, since hair color is multiplied onto it at runtime, hair should be black and white. The brightest part should be white, the darkest part gray (since black would always result in pitch black no matter the hair color).
 
@@ -63,10 +62,4 @@ And inside your datapack:
 
 `data/[yourNamespace]/skins/hair/[gender].json`
 
-For example:
-```json
-{
-    "count": 15,
-    "chance": 1.0
-}
-```
+Settings are the same as for clothing but lacks profession.
