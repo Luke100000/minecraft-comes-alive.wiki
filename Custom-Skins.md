@@ -21,7 +21,7 @@ And inside your datapack:
 Gender is either male, female or neutral.
 The `.json` file contains a map of your skins, make sure the values match the textures available. Each skin can have additional settings.
 
-Settings:
+## Settings
 * `count` if set, a bulk of similar clothes are loaded. `%d` in the key will be replaced by the increasing number, starting from 0. Bulk clothes will never overwrite individual clothes.
 * `profession` the full identifier of the profession this clothing is limited to, or null if it's neutral (default null)
 * `chance` the weight this clothing will appear (default 1)
