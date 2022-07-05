@@ -51,7 +51,9 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 # Compability
 
-MCA is usually compatible with every mod, except when it comes to recognising items (e.g. gifting).
+MCA is usually compatible with most mods, except when it comes to recognising items (e.g. gifting).
+
+Mods that also change how villagers work might cause issues. Please refer to the incompatible mods for known cases 
 
 Following mods have the required resourcepacks included and are therefore fully compatible:
 
