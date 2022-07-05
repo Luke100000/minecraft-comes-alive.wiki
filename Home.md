@@ -29,6 +29,10 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **A:** Open chat and type: /mca propose [player name]. Then the other player has to open up chat and type /mca accept [player name]
 
+**Q: How to expand a village?**
+
+**A:** Build a building and register it using the blueprint near the existing border
+
 **Q: Polygamy?**
 
 **A:** No. This would be hard to implement and could cause many bugs
