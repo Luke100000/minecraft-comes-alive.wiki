@@ -55,7 +55,7 @@ MCA is usually compatible with most mods, except when it comes to recognising it
 
 Mods that also change how villagers work might cause issues. Please refer to the incompatible mods for known cases 
 
-Following mods have the required resourcepacks included and are therefore fully compatible:
+**Following mods have the required resourcepacks included and are therefore fully compatible:**
 
 * [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) (1.16.5, 1.18.2)
 * [Atmospheric](https://www.curseforge.com/minecraft/mc-mods/atmospheric) (1.16.5)
