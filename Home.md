@@ -8,4 +8,12 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 ### FAQ
 
-### Known Issues
+### Known incompatibilities
+
+**[Me](https://www.curseforge.com/members/sirben99/projects)**
+
+**[Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)**
+
+**[Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on)**
+
+**[Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers)**
