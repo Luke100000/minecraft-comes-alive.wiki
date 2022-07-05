@@ -33,6 +33,10 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **A:** Build a building and register it using the blueprint near the existing border
 
+**Q: Do regular villagers still exist?**
+
+**A:** Only on existing worlds
+
 **Q: Polygamy?**
 
 **A:** No. This would be hard to implement and could cause many bugs
