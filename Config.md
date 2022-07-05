@@ -111,4 +111,3 @@ public boolean useModernUSANamesOnly = false; // use names as in pre 7.3.2 inste
   "#minecraft:trapdoors",
   "#minecraft:walls"
 ]
-``
