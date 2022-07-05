@@ -55,7 +55,7 @@ MCA is usually compatible with every mod, except when it comes to recognising it
 
 Following mods have the required resourcepacks included and are therefore fully compatible:
 
-* [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) (1.16.5-1.18.2)
+* [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) (1.16.5, 1.18.2)
 * [Atmospheric](https://www.curseforge.com/minecraft/mc-mods/atmospheric) (1.16.5)
 * [Autumity](https://www.curseforge.com/minecraft/mc-mods/autumnity) (1.16.5
 * [Berry Good](https://www.curseforge.com/minecraft/mc-mods/berry-good) (1.16.5)
