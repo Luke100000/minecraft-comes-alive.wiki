@@ -5,3 +5,7 @@
 Minecraft Comes Alive (MCA) is a Minecraft mod that greatly extends the functionality of villagers by adding interaction, marriage, children genetics, and more!
 
 This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correlated with the old wikia.
+
+### FAQ
+
+### Known Issues
