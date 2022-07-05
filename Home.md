@@ -27,7 +27,7 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **Q: Polygamy?**
 
-**A:** No
+**A:** No. This would be hard to implement and could cause many bugs
 
 ### Known incompatibilities
 
