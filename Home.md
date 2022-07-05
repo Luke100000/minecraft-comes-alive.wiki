@@ -10,7 +10,7 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **Q: Will MCA be backported to older versions?**
 
-**A:** No, but your free to do it your self
+**A:** No, but your free to do it yourself
 
 ****Q:** Does MCA work with custom villager profession mods?**
 
