@@ -18,7 +18,7 @@ A: Yes
 
 ****Q:** Where is the config file located?**
 
-A: Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config
+A: Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
    For more info on how the config works, refer to the Config section
 
 ### Known incompatibilities
