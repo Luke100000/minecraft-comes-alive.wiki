@@ -66,8 +66,6 @@ Following mods have the required resourcepacks included and are therefore fully 
 
 **Known incompatibilities**
 
-* **[Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)**
-
-* **[Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on)**
-
-* **[Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers)**
+* [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
+* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on)
+* [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers)
