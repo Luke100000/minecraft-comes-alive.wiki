@@ -41,6 +41,21 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **A:** No. This would be hard to implement and could cause many bugs
 
+### Compability
+
+MCA is usually compatible with every mod, except when it comes to recognising items (e.g. gifting).
+
+Following mods have the required resourcepacks included and are therefore fully compatible:
+
+* Farmer's Delight
+* Atmospheric
+* Autumity
+* Berry Good
+* Buzzier Bees
+* Environmental
+* Neopolitan
+* Upgrade Aquatic
+
 ### Known incompatibilities
 
 * **[Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)**
