@@ -56,7 +56,7 @@ Following mods have the required resourcepacks included and are therefore fully 
 * Neopolitan
 * Upgrade Aquatic
 
-**Known incompatibilities**
+## Known incompatibilities
 
 * **[Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)**
 
