@@ -25,6 +25,10 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 **A:** Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
    For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
 
+**Q: How to marry another player?**
+
+**A:** Open chat and type: /mca propose [player name]. Then the other player has to open up chat and type /mca accept [player name]
+
 **Q: Polygamy?**
 
 **A:** No. This would be hard to implement and could cause many bugs
