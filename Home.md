@@ -8,6 +8,10 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 ### FAQ
 
+**Q: Will MCA be backported to older versions?**
+
+**A:** No, but your free to do it your self
+
 ****Q:** Does MCA work with custom villager profession mods?**
 
 **A:** Yes, but the villagers dont have profession specific skins
@@ -20,6 +24,10 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **A:** Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
    For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
+
+**Q: Polygamy?**
+
+**A:** No
 
 ### Known incompatibilities
 
