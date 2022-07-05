@@ -19,7 +19,7 @@ A: Yes
 ****Q:** Where is the config file located?**
 
 A: Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
-   For more info on how the config works, refer to the Config section
+   For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
 
 ### Known incompatibilities
 
