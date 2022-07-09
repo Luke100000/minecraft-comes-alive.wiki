@@ -18,39 +18,32 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **Q: Will MCA be backported to older versions?**
 
-**A:** No, but your free to do it yourself
-
+**A:** No, but your free to do it yourself  
 
 ****Q:** Does MCA work with custom villager profession mods?**
 
-**A:** Yes, but the villagers dont have profession specific skins
-
+**A:** Yes, but the villagers dont have profession specific skins  
 
 ****Q:** Does MCA work with mods that change trades?**
 
 **A:** Yes
-
 
 ****Q:** Where is the config file located?**
 
 **A:** Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
    For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
 
-
 **Q: How to marry another player?**
 
 **A:** Open chat and type: /mca propose [player name]. Then the other player has to open up chat and type /mca accept [player name]
-
 
 **Q: How to expand a village?**
 
 **A:** Build a building and register it using the blueprint near the existing border
 
-
 **Q: Do regular villagers still exist?**
 
 **A:** Only on existing worlds
-
 
 **Q: Polygamy?**
 
