@@ -5,16 +5,59 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "overwriteOriginalVillagers": true,
 "overwriteOriginalZombieVillagers": true,
 
+// Chance of baby zombies spawning
+"babyZombieChance": 0.25,
+
+// Ask MCA villagers if they are a certain tag
+"villagerTagsHacks": true,
+
+// Enable villager infection, infection chance and trading level resistance
+"enableInfection": true,
+"infectionChance": 5,
+"infectionChanceDecreasePerLevel": 0.25,
+
+// Allow Grim Reaper spawning
+"allowGrimReaper": true,
+
+// Prefix that the villagers will use when chatting
+"villagerChatPrefix": "",
+
+// Toggle baby immunity from the player
+"canHurtBabies": true,
+
+// Toggle village name notification when entering one, marriage notification and birth notification
+"enterVillageNotification": true,
+"villagerMarriageNotification": true,
+"villagerBirthNotification": true,
+
+// The amount of hearts to be considered as a friend
+"heartsToBeConsideredAsFriend": 40,
+
 // Chances are usually given in percentages
 "chanceToHaveTwins": 2,
+
+// The amount of hearts required for marriage, engagement and bouquet
+"marriageHeartsRequirement": 100.0,
+"engagementHeartsRequirement": 50.0,
+"bouquetHeartsRequirement": 10.0,
 
 // Time is usually given in ticks, with 20 ticks per second and a Minecraft day of 24000 ticks
 "babyItemGrowUpTime": 24000,
 "villagerMaxAgeTime": 192000,
 
+// Max health for villagers
+"villagerMaxHealth": 20,
+
 // Whenever villagers are stuck, they could teleport. Disabled as it may cause villagers disapearing
 "allowVillagerTeleporting": false,
 "villagerMinTeleportationDistance": 144.0,
+
+// Amount of hearts youll get with your child
+"childInitialHearts": 100,
+
+// Hearts required for villager to greet you and how many days have been until a villager comes and greets you
+"greetHeartsThreshold": 75,
+"greetAfterDays": 1,
 
 // Villagerr percentage with biome-independent skin color
 "immigrantChance": 20,
@@ -30,8 +73,17 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // If guards should attack all Monsters. Can be helpful in modded environments, can also cause Guards to attack passive monsters. Fine tune with the priority list.
 "guardsTargetMonsters": false,
 
+// Villager height factor (Male villagers are slightly larger and wider than female villagers)
+"maleVillagerHeightFactor": 0.9,
+"femaleVillagerHeightFactor": 0.85,
+"maleVillagerWidthFactor": 1.0,
+"femaleVillagerWidthFactor": 0.95,
+
+// Show name tags above villagers
+"showNameTags": true,
+
 // Voices enable sound in general, vanilla voices use the vanilla sounds instead of the new
-"useVoices": false,
+"useMCAVoices": true,": false,
 "useVanillaVoices": false,
 
 // Each interaction adds one fatigue, with each fatigue making the next interaction harder
@@ -44,19 +96,38 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Use the vanilla models
 "useSquidwardModels": false,
 
+// Enable breasts on females
+"enableBoobs": true,
+
+// The amount of ticks burned clouts will be worn
+"burnedClothingTickLength": 3600,
+
+// Chance that a villager has colored hair
+"coloredHairChance": 0.02,
+
 // Every n villager will become a guard
 "guardSpawnRate": 6,
 
-// Control the amount of taxes villager provide, 0 disables them
-"taxesFactor": 0.5,
+// Control the amount of taxes villager provide and the time between when taxes are collected. taxSeason is in ticks
+"taxesFactor": 1.5,
+"taxSeason": 168000,
 
-// Once a minute, the village is updated. 5% of each update marriages or births happen.
+// Once a minute, the village is updated. 5% of each update marriages, adventure spawns or births happen. 
 "marriageChance": 5,
+"adventurerAtInnChance": 5,
 "childrenChance": 5,
 
 // Bounty hunters Attack you once a day if you have a bad reputation (bountyHunterThreshold)
-"bountyHunterInterval": 24000,
-"bountyHunterThreshold": -5,
+"bountyHunterInterval": 48000,
+"bountyHunterHeartsInterval": -150,
+
+// Toggle if the Inn will spawn Adventurers, Cultists and Wandering Traders
+"innSpawnsAdventurers": true,
+"innSpawnsCultists": true,
+"innSpawnsWanderingTraders": true,
+
+// The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to the village message
+"minimumBuildingsToBeConsideredAVillage": 3,
 
 // Villagers remember their last gift and will respond less happy about repetitions.
 // The formula is occurrences * giftDesaturationFactor * max(satisfaction, 0) ^ giftDesaturationExponent
@@ -68,9 +139,12 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "giftSatisfactionFactor": 0.33,
 
 // How much a gift will influence the mood
-"giftMoodEffect": 0.5f,
-"baseGiftMoodEffect": 2,
+"giftMoodEffect": 0.5,
+"baseGiftMoodEffect": 2.0,
 "giftDesaturationReset": 24000,
+
+// Toggle if players are allowed to marry each other
+"allowPlayerMarriage": true,
 
 // Bigger buildings may cause small lag spikes on a rescan
 "maxBuildingSize": 8192,
