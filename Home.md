@@ -96,10 +96,10 @@ Mods that also change how villagers work might cause issues. Please refer to the
 * [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) (1.16.5, 1.18.2)
 * [Atmospheric](https://www.curseforge.com/minecraft/mc-mods/atmospheric) (1.16.5)
 * [Autumity](https://www.curseforge.com/minecraft/mc-mods/autumnity) (1.16.5
-* [Berry Good](https://www.curseforge.com/minecraft/mc-mods/berry-good) (1.16.5)
-* [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) (1.16.5)
+* [Berry Good](https://www.curseforge.com/minecraft/mc-mods/berry-good) (1.16.5, 1.18.2)
+* [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) (1.16.5, 1.18.2)
 * [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental) (1.16.5)
-* [Neopolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan) (1.16.5)
+* [Neopolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan) (1.16.5, 1.18.2)
 * [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) (1.16.5)
 
 **Known incompatibilities**
