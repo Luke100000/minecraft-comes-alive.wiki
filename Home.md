@@ -44,15 +44,15 @@ This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correla
 
 **A:** Yes
 
-**Q:** Does MCA work with custom villager profession mods?**
+**Q: Does MCA work with custom villager profession mods?**
 
 **A:** Yes, but the villagers dont have profession specific skins
 
-**Q:** Does MCA work with mods that change trades?**
+**Q: Does MCA work with mods that change trades?**
 
 **A:** Yes
 
-**Q:** Where is the config file located?**
+**Q: Where is the config file located?**
 
 **A:** Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
    For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
