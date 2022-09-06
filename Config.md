@@ -25,7 +25,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "canHurtBabies": true,
 
 // Toggle village name notification when entering one, marriage notification, birth notification, villager restock notification, when someone arrives at 
-the Inn notifications and if the notifications should be showed in chat instead of above the hotbar
+// the Inn notifications and if the notifications should be showed in chat instead of above the hotbar
 "enterVillageNotification": true,
 "villagerMarriageNotification": true,
 "villagerBirthNotification": true,
@@ -76,10 +76,10 @@ the Inn notifications and if the notifications should be showed in chat instead 
 "traitInheritChance": 0.5,
 
 // Allows the player to add blocked traits, which are: Left Handed, Coeliac Disease, Diabetes, Vegetarian, Electrified and Sirben
-These traits are blocked my default since they dont do anything on players gameplay vice
+// These traits are blocked by default, since they dont do anything on players gameplay vice
 "bypassTraitRestrictions": false,
 
-// Chance of villagers being night owls, meaning they will stay wake at night and sleep at day and if villagers are allowed to be Night Owels. This is set to false by default since its not tested on survival yet, proceed with caution and take backups if enabled
+// Chance of villagers being night owls, meaning they will stay wake at night and sleep at day and if villagers are allowed to be Night Owels. This is // set to false by default since its not tested on survival yet, proceed with caution and take backups if enabled
 "nightOwlChance": 0.5,
 "allowAnyNightOwl": false,
 
@@ -87,7 +87,7 @@ These traits are blocked my default since they dont do anything on players gamep
 "heartsForPardonHit": 30,
 "pardonPlayerTicks": 1200,
 
-// If guards should attack all Monsters. Can be helpful in modded environments, can also cause Guards to attack passive monsters. Fine tune with the priority list.
+// If guards should attack all Monsters. Can be helpful in modded environments, can also cause Guards to attack passive monsters. Fine tune with the // priority list.
 "guardsTargetMonsters": false,
 
 // Villager height factor (Male villagers are slightly larger and wider than female villagers)
@@ -149,7 +149,7 @@ These traits are blocked my default since they dont do anything on players gamep
 // Percentage of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones
 "percentageOfVanillaVillages": 0,
 
-// The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to the village message
+// The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to // the village message
 "minimumBuildingsToBeConsideredAVillage": 3,
 
 // Dimensions where villagers will not be converted to MCA ones
@@ -162,22 +162,22 @@ These traits are blocked my default since they dont do anything on players gamep
 ],
 
 // List of all the allowed terms. Terms are case-insensitive:
-Natural
-Chunk_generation
-Spawner
-Structure
-Breeding
-Mob_summoned
-Jockey
-Event
-Conversion
-Reinforcement
-Triggered
-Bucket
-Spawn_egg
-Command
-Dispenser
-Patrol
+// Natural
+// Chunk_generation
+// Spawner
+// Structure
+// Breeding
+// Mob_summoned
+// Jockey
+// Event
+// Conversion
+// Reinforcement
+// Triggered
+// Bucket
+// Spawn_egg
+// Command
+// Dispenser
+// Patrol
 
 // List of items villagers cant be interacted with
 "villagerInteractionItemBlacklist": [
@@ -313,13 +313,13 @@ Patrol
 },
 
 // Description for professionConversionsMap: 
-Designed to be able to use clothing from another profession, if your mod does not supply any to us
-Example: You can make a Butcher wear Armorer's clothing, or villagers wear a certain professions clothing by default.
-Only Adult clothing is used in this, baby and child clothing remains unchanged.
+// Designed to be able to use clothing from another profession, if your mod does not supply any to us
+// Example: You can make a Butcher wear Armorer's clothing, or villagers wear a certain professions clothing by default.
+// Only Adult clothing is used in this, baby and child clothing remains unchanged.
 
-Description for  shaderLocationsMap: 
-If the camera entity has the specified trait, it'll apply the shader, and remove it when the current camera entity does not.
-Requires `enablePlayerShaders` to be true to utilize this feature
+// Description for  shaderLocationsMap: 
+// If the camera entity has the specified trait, it'll apply the shader, and remove it when the current camera entity does not.
+// Requires `enablePlayerShaders` to be true to utilize this feature
 
 // Option for playerRendererBlacklist
 "playerRendererBlacklist": {
@@ -329,5 +329,5 @@ Requires `enablePlayerShaders` to be true to utilize this feature
 }
 
 // Description for playerRendererBlacklist:
-Allows you to disable certain render elements of the player model if certain mods are present
-Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
+// Allows you to disable certain render elements of the player model if certain mods are present
+// Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
