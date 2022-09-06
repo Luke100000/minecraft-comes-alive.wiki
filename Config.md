@@ -5,16 +5,15 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "overwriteOriginalVillagers": true,
 "overwriteOriginalZombieVillagers": true,
 
+// Add Modded Villagers to be converted into MCA villagers, if they are not converted already. Same for modded Zombie Villagers
+"moddedVillagerWhitelist": [],
+"moddedZombieVillagerWhitelist": [],
+
 // Chance of baby zombies spawning
 "babyZombieChance": 0.25,
 
 // Ask MCA villagers if they are a certain tag
 "villagerTagsHacks": true,
-
-// Enable villager infection, infection chance and trading level resistance
-"enableInfection": true,
-"infectionChance": 5,
-"infectionChanceDecreasePerLevel": 0.25,
 
 // Allow Grim Reaper spawning
 "allowGrimReaper": true,
@@ -25,13 +24,23 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Toggle baby immunity from the player
 "canHurtBabies": true,
 
-// Toggle village name notification when entering one, marriage notification and birth notification
+// Toggle village name notification when entering one, marriage notification, birth notification, villager restock notification, when someone arrives at 
+the Inn notifications and if the notifications should be showed in chat instead of above the hotbar
 "enterVillageNotification": true,
 "villagerMarriageNotification": true,
 "villagerBirthNotification": true,
+"innArrivalNotification": true,
+"villagerRestockNotification": true,
+"showNotificationsAsChat": false,
 
 // The amount of hearts to be considered as a friend
 "heartsToBeConsideredAsFriend": 40,
+
+// Enable villager infection, infection chance, trading level resistance and how long until a villager turns to zombie after infection in ticks
+"enableInfection": true,
+"infectionChance": 5,
+"infectionChanceDecreasePerLevel": 0.25,
+"infectionTime": 72000
 
 // Chances are usually given in percentages
 "chanceToHaveTwins": 2,
@@ -66,6 +75,14 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "traitChance": 0.25,
 "traitInheritChance": 0.5,
 
+// Allows the player to add blocked traits, which are: Left Handed, Coeliac Disease, Diabetes, Vegetarian, Electrified and Sirben
+These traits are blocked my default since they dont do anything on players gameplay vice
+"bypassTraitRestrictions": false,
+
+// Chance of villagers being night owls, meaning they will stay wake at night and sleep at day and if villagers are allowed to be Night Owels. This is set to false by default since its not tested on survival yet, proceed with caution and take backups if enabled
+"nightOwlChance": 0.5,
+"allowAnyNightOwl": false,
+
 // For every n hearts, you may hit a villager without having guards attack you
 "heartsForPardonHit": 30,
 "pardonPlayerTicks": 1200,
@@ -88,7 +105,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 
 // Each interaction adds one fatigue, with each fatigue making the next interaction harder
 "interactionChanceFatigue": 1,
-"interactionFatigueCooldown": 4800,
+"interactionFatigueCooldown": 3000,
 
 // Trading level increases max health
 "villagerHealthBonusPerLevel": 5,
@@ -105,6 +122,9 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Chance that a villager has colored hair
 "coloredHairChance": 0.02,
 
+// Amount of hearts required for a villager to appear on a tombstone. Doesent apply to family members, since they will be added automatically
+"heartsRequiredToAutoSpawnGravestone": 10,
+
 // Every n villager will become a guard
 "guardSpawnRate": 6,
 
@@ -118,7 +138,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "childrenChance": 5,
 
 // Bounty hunters Attack you once a day if you have a bad reputation (bountyHunterThreshold)
-"bountyHunterInterval": 48000,
+"bountyHunterInterval": 24000,
 "bountyHunterHeartsInterval": -150,
 
 // Toggle if the Inn will spawn Adventurers, Cultists and Wandering Traders
@@ -126,8 +146,43 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "innSpawnsCultists": true,
 "innSpawnsWanderingTraders": true,
 
+// Percentage of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones
+"percentageOfVanillaVillages": 0,
+
 // The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to the village message
 "minimumBuildingsToBeConsideredAVillage": 3,
+
+// Dimensions where villagers will not be converted to MCA ones
+"villagerDimensionBlacklist": [],
+
+// Control where villagers can be converted. Defaults are naturally spawning and in structures
+"allowedSpawnReasons": [
+  "natural",
+  "structure"
+],
+
+// List of all the allowed terms. Terms are case-insensitive:
+Natural
+Chunk_generation
+Spawner
+Structure
+Breeding
+Mob_summoned
+Jockey
+Event
+Conversion
+Reinforcement
+Triggered
+Bucket
+Spawn_egg
+Command
+Dispenser
+Patrol
+
+// List of items villagers cant be interacted with
+"villagerInteractionItemBlacklist": [
+  "minecraft:bucket"
+],
 
 // Villagers remember their last gift and will respond less happy about repetitions.
 // The formula is occurrences * giftDesaturationFactor * max(satisfaction, 0) ^ giftDesaturationExponent
@@ -146,7 +201,8 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Toggle if players are allowed to marry each other
 "allowPlayerMarriage": true,
 
-// Bigger buildings may cause small lag spikes on a rescan
+// Min and Max building sizes and Max building radius. Bigger buildings may cause small lag spikes on a rescan
+"minBuildingSize": 32,
 "maxBuildingSize": 8192,
 "maxBuildingRadius": 320,
 
@@ -169,6 +225,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "allowDestinyCommandMoreThanOnce": false, // Allow to redo your destiny whenever you want
 "allowDestinyTeleportation": true, // Allow teleportation, e.g. the last pages on the destiny
 "enableVillagerPlayerModel": true, // Allow players to look like villagers
+"enablePlayerShaders": true, // Allow shaderLocationsMap option to work
 "forceVillagerPlayerModel": false, // Force them to look like villagers (the player button is not available)
 "allowPlayerEditor": true, // Allow to reopen the editor (will only show name, gender, etc, as clothing and hair are changable via items)
 "useModernUSANamesOnly" = false; // use names as in pre 7.3.2 instead of international names
@@ -208,3 +265,69 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
   "#minecraft:trapdoors",
   "#minecraft:walls"
 ]
+
+// Structures that can be mentioned in Rumors conversation option
+"structuresInRumors": [
+    "igloo",
+    "pyramid",
+    "ruined_portal_desert",
+    "ruined_portal_swamp",
+    "ruined_portal",
+    "ruined_portal_mountain",
+    "mansion",
+    "monument",
+    "shipwreck",
+    "shipwreck_beached",
+    "village_desert",
+    "village_taiga",
+    "village_snowy",
+    "village_plains",
+    "village_savanna",
+    "swamp_hut",
+    "mineshaft",
+    "jungle_pyramid",
+    "pillager_outpost"
+],
+
+// Locations where Destiny feature will teleport the player
+"destinyLocations": [
+    "somewhere",
+    "shipwreck_beached",
+    "village_desert",
+    "village_taiga",
+    "village_snowy",
+    "village_plains",
+    "village_savanna"
+],
+
+// Used for specifying if a structure has any additional translations
+"destinyLocationsToTranslationMap": {
+    "shipwreck_beached": "destiny.story.sailing",
+    "default": "destiny.story.travelling"
+},
+
+// Options for professionConversionsMap and shaderLocationsMap.
+"professionConversionsMap": {},
+  "shaderLocationsMap": {
+    "color_blind": "minecraft:shaders/post/desaturate.json"
+},
+
+// Description for professionConversionsMap: 
+Designed to be able to use clothing from another profession, if your mod does not supply any to us
+Example: You can make a Butcher wear Armorer's clothing, or villagers wear a certain professions clothing by default.
+Only Adult clothing is used in this, baby and child clothing remains unchanged.
+
+Description for  shaderLocationsMap: 
+If the camera entity has the specified trait, it'll apply the shader, and remove it when the current camera entity does not.
+Requires `enablePlayerShaders` to be true to utilize this feature
+
+// Option for playerRendererBlacklist
+"playerRendererBlacklist": {
+    "firstperson": "arms",
+    "epicfight": "all",
+    "firstpersonmod": "arms"
+}
+
+// Description for playerRendererBlacklist:
+Allows you to disable certain render elements of the player model if certain mods are present
+Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
