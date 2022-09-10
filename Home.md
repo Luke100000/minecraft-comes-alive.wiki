@@ -2,17 +2,18 @@
 
 # Welcome to the Minecraft Comes Alive wiki!
 
-Minecraft Comes Alive (MCA) is a Minecraft mod that replaces Minecraft's villagers with normal player-like NPCs. It works in single player, LAN, and SMP.
-
-Villagers can be interacted with - you can talk to them, ask them to follow you, set their home, give them gifts, etc. Interacting with people builds relationships. Get your relationship high enough, and you will be able to marry someone.
-
-After getting married, you will be able to have children who will do many chores for you such as: Farming, Fishing, Woodcutting, Hunting, and Mining.
-
-Children will eventually grow up into adults. Adults can get married and have children of their own, and this cycle can repeat indefinitely!
+Minecraft Comes Alive (MCA) is a Minecraft mod that replaces Minecraft's villagers with normal player-like NPCs. It works in single player, LAN, and SMP. Villagers can be interacted with - you can talk to them, ask them to follow you, set their home, give them gifts, etc. Interacting with people builds relationships. Get your relationship high enough, and you will be able to marry someone. After getting married, you will be able to have children who will do many chores for you such as: Farming, Fishing, Woodcutting, Hunting, and Mining. Children will eventually grow up into adults. Adults can get married and have children of their own, and this cycle can repeat indefinitely!
 
 MCA Reborn is a rewrite of MCA for Minecraft 1.16.5 and upwards, featuring extended village management, villager genetics and various enhancements.
 
 This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correlated with the old wikia.
+
+# Community Fandom
+This GitHub Wiki is mainly used for more technical information, for everything else I will refer to the community fandom here:
+
+https://minecraft-comes-alive-reborn.fandom.com/wiki/Blueprint
+
+The fandom is not guaranteed to be up to date but should be fairly accurate.
 
 # FAQ
 
