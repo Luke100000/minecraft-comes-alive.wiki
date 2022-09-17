@@ -64,6 +64,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Amount of hearts youll get with your child
 "childInitialHearts": 100,
 
+//IMPORTANT: Only full numbers allowed for greetAfterDays, otherwise ur game will crash
 // Hearts required for villager to greet you and how many days have been until a villager comes and greets you
 "greetHeartsThreshold": 75,
 "greetAfterDays": 1,
