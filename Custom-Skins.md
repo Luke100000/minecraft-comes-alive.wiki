@@ -26,7 +26,7 @@ The `.json` file contains a map of your skins, make sure the values match the te
 * `profession` the full identifier of the profession this clothing is limited to, or null if it's neutral (default null)
 * `chance` the weight this clothing will appear (default 1)
 * `exclude` exclude this clothing from randomly choosing it as it might be a special clothing (e.g. baby clothes).
-* `temperature` an indicator of the target temperature. Biomes have temperatures between freezing (-2) and hot (2) and will choose clothing appropriate to the temperature. If the temp mismatches by more than 2, it is not chosen.
+* `temperature` an indicator of the target temperature. WIP, do not use.
 
 For example:
 ```json
