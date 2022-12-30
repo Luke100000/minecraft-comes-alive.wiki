@@ -332,3 +332,11 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Description for playerRendererBlacklist:
 // Allows you to disable certain render elements of the player model if certain mods are present
 // Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
+
+// A map of all possible tax items with their value in units.
+// Every item has the same chance of being picked, until taxes are fully paid off.
+// If the item is too expensive (value larger than available tax budget) it may randomly not get picked.
+"taxesMap": {
+  "minecraft:emerald": 1.0
+}
+```
