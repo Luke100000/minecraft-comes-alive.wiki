@@ -1,0 +1,16 @@
+One funny feature of MCA is the AI based conversation. For privacy reasons, it is disabled by default. Enable it in the config:
+```json
+"enableVillagerChatAI": true,
+```
+
+Then, the AI waits until the player starts a conversation by saying the name of the villager out loud. E.g.
+```
+Hi Carl, how are you?
+```
+You do not need to care about lower/upper case nor accents.
+
+Once a conversation is started you can talk without mentioning the name.
+
+The AI is limited in terms of memory and environment. They know their personality, the players achievement and their approximate surrounding, but that's about it. Asking about how they like your house for example will result in fancy, but completely guessed responses. Same with memory, they only remember the last ~2000 words of your conversation.
+
+To stop a conversation, just leave.
