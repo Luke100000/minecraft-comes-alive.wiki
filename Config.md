@@ -229,6 +229,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "enablePlayerShaders": true, // Allow shaderLocationsMap option to work
 "forceVillagerPlayerModel": false, // Force them to look like villagers (the player button is not available)
 "allowPlayerEditor": true, // Allow to reopen the editor (will only show name, gender, etc, as clothing and hair are changable via items)
+"allowFullPlayerEditor": true, // Allow everyone access to the full player editor
 "useModernUSANamesOnly" = false; // use names as in pre 7.3.2 instead of international names
 
 // A detailed priority list of targets guards will attack
