@@ -21,6 +21,7 @@ Do not share sensitive information, and keep in mind that everything you say may
 # Increase Conversation Limit
 The AI is expensive, and therefore is limited.
 You can easily extend that limit:
+* Make sure to have 7.4.0 (no release canditate) installed!
 * Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.
 * Then, ingame, type `/mca verify your@email.com`, using the same email as you use to login to Patreon
 * Enjoy a much higher limit!
