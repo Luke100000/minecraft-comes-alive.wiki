@@ -14,3 +14,5 @@ Once a conversation is started you can talk without mentioning the name.
 The AI is limited in terms of memory and environment. They know their personality, the players achievement and their approximate surrounding, but that's about it. Asking about how they like your house for example will result in fancy, but completely guessed responses. Same with memory, they only remember the last ~2000 words of your conversation.
 
 To stop a conversation, just leave.
+
+Do not share sensitive information, and keep in mind that everything you say may be used for evaluation or training.
