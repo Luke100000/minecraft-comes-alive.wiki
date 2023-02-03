@@ -12,7 +12,7 @@ You do not need to care about lower/upper case nor accents.
 
 Once a conversation is started you can talk without mentioning the name.
 
-The AI is limited in terms of memory and environment. They know their personality, the players achievement and their approximate surrounding, but that's about it. Asking about how they like your house for example will result in fancy, but completely guessed responses. Same with memory, they only remember the last ~2000 words of your conversation.
+The AI is limited in terms of memory and environment. They know their personality, the players achievement and their approximate surrounding, but that's about it. Asking about how they like your house for example will result in fancy, but completely guessed responses. Same with memory, they only remember the last few dozen sentences of your conversation.
 
 To stop a conversation, just leave.
 
@@ -26,3 +26,11 @@ You can easily extend that limit:
 * Then, ingame, type `/mca verify your@email.com`, using the same email as you use to login to Patreon
 * Enjoy a much higher limit!
 * If something fails, feel free to ping me on Discord at Conczin#0464
+
+# Tune the intelligence
+In the config you will find a value `villagerChatAIIntelligence`, default 4. It controls the amount of information given to the AI, and thus the quality and price. If you do not care about that little bit of extra immersion you can decrease this value and talk longer before running into the cooldown.
+* 1: Villager knows its traits and biome
+* 2: Villager knows relations
+* 3: Villager has more relations
+* 4: Villager knows buildings
+* 5: Villager knows about your advancements
