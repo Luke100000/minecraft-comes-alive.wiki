@@ -228,10 +228,10 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "allowPlayerEditor": true,
 
 // Allow everyone access to the full player editor
-"allowFullPlayerEditor": true;
+"allowFullPlayerEditor": true,
 
 // use names as in pre 7.3.2 instead of international names
-"useModernUSANamesOnly" = false;
+"useModernUSANamesOnly" = false,
 
 // A detailed priority list of targets guards will attack
 // Negative means ignore
