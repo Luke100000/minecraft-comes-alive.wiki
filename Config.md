@@ -57,14 +57,14 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Max health for villagers
 "villagerMaxHealth": 20,
 
-// Whenever villagers are stuck, they could teleport. Disabled as it may cause villagers disapearing
+// Whenever villagers are stuck, they could teleport. Disabled as it may cause villagers disappearing
 "allowVillagerTeleporting": false,
 "villagerMinTeleportationDistance": 144.0,
 
 // Amount of hearts youll get with your child
 "childInitialHearts": 100,
 
-//IMPORTANT: Only full numbers allowed for greetAfterDays, otherwise ur game will crash
+//IMPORTANT: Only full numbers allowed for greetAfterDays, otherwise your game will crash
 // Hearts required for villager to greet you and how many days have been until a villager comes and greets you
 "greetHeartsThreshold": 75,
 "greetAfterDays": 1,
@@ -123,7 +123,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Chance that a villager has colored hair
 "coloredHairChance": 0.02,
 
-// Amount of hearts required for a villager to appear on a tombstone. Doesent apply to family members, since they will be added automatically
+// Amount of hearts required for a villager to appear on a tombstone. Doesn't apply to family members, since they will be added automatically
 "heartsRequiredToAutoSpawnGravestone": 10,
 
 // Every n villager will become a guard
@@ -138,7 +138,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "adventurerAtInnChance": 5,
 "childrenChance": 5,
 
-// Bounty hunters Attack you once a day if you have a bad reputation (bountyHunterThreshold)
+// Bounty hunters Attack you once a day if you have a bad reputation
 "bountyHunterInterval": 24000,
 "bountyHunterHeartsInterval": -150,
 
@@ -157,28 +157,11 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "villagerDimensionBlacklist": [],
 
 // Control where villagers can be converted. Defaults are naturally spawning and in structures
+// List of all allowed, case-insensitive terms: Natural, Chunk_generation, Spawner, Structure, Breeding, Mob_summoned, Jockey, Event, Conversion, Reinforcement, Triggered, Bucket, Spawn_egg, Command, Dispenser, Patrol
 "allowedSpawnReasons": [
   "natural",
   "structure"
 ],
-
-// List of all the allowed terms. Terms are case-insensitive:
-// Natural
-// Chunk_generation
-// Spawner
-// Structure
-// Breeding
-// Mob_summoned
-// Jockey
-// Event
-// Conversion
-// Reinforcement
-// Triggered
-// Bucket
-// Spawn_egg
-// Command
-// Dispenser
-// Patrol
 
 // List of items villagers cant be interacted with
 "villagerInteractionItemBlacklist": [
@@ -210,7 +193,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Grim reaper altar min pillar size
 "minPillarHeight": 2,
 
-// Chopping-chore max tree height, validgiftMoodEffect logs and valid tree-bottom-blocks
+// Chopping-chore max tree height, valid logs and valid tree-bottom-blocks
 "maxTreeHeight": 8,
 "maxTreeTicks": {
   "#minecraft:logs": 60
@@ -220,17 +203,35 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
   "minecraft:dirt"
 ],
 
-// Detailed control over the initial destiny screen
-"launchIntoDestiny": true, // Launch into it when a new player joins
-"allowDestinyCommandOnce": true, // Allow to modify your destiny via command once
-"allowDestinyCommandMoreThanOnce": false, // Allow to redo your destiny whenever you want
-"allowDestinyTeleportation": true, // Allow teleportation, e.g. the last pages on the destiny
-"enableVillagerPlayerModel": true, // Allow players to look like villagers
-"enablePlayerShaders": true, // Allow shaderLocationsMap option to work
-"forceVillagerPlayerModel": false, // Force them to look like villagers (the player button is not available)
-"allowPlayerEditor": true, // Allow to reopen the editor (will only show name, gender, etc, as clothing and hair are changable via items)
-"allowFullPlayerEditor": true, // Allow everyone access to the full player editor
-"useModernUSANamesOnly" = false; // use names as in pre 7.3.2 instead of international names
+// Launch into it when a new player joins
+"launchIntoDestiny": true,
+
+// Allow to modify your destiny via command once
+"allowDestinyCommandOnce": true,
+
+// Allow to redo your destiny whenever you want
+"allowDestinyCommandMoreThanOnce": false,
+
+// Allow teleportation, e.g. the last pages on the destiny
+"allowDestinyTeleportation": true,
+
+// Allow players to look like villagers
+"enableVillagerPlayerModel": true,
+
+// Allow shaderLocationsMap option to work
+"enablePlayerShaders": true,
+
+// Force them to look like villagers (the player button is not available)
+"forceVillagerPlayerModel": false,
+
+// Allow to reopen the editor (will only show name, gender, etc, as clothing and hair are changable via items)
+"allowPlayerEditor": true,
+
+// Allow everyone access to the full player editor
+"allowFullPlayerEditor": true;
+
+// use names as in pre 7.3.2 instead of international names
+"useModernUSANamesOnly" = false;
 
 // A detailed priority list of targets guards will attack
 // Negative means ignore
@@ -309,30 +310,27 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 },
 
 // Options for professionConversionsMap and shaderLocationsMap.
-"professionConversionsMap": {},
-  "shaderLocationsMap": {
+// Designed to be able to use clothing from another profession, if your mod does not supply any to us
+// Only Adult clothing is used in this, baby and child clothing remains unchanged.
+"professionConversionsMap": {
+    "your_mod:your_profession": "mca:guard",
+    "default": "minecraft:blacksmith"
+},
+
+// If the camera entity has the specified trait, it'll apply the shader, and remove it when the current camera entity does not.
+// Requires `enablePlayerShaders` to be true to utilize this feature
+"shaderLocationsMap": {
     "color_blind": "minecraft:shaders/post/desaturate.json"
 },
 
-// Description for professionConversionsMap: 
-// Designed to be able to use clothing from another profession, if your mod does not supply any to us
-// Example: You can make a Butcher wear Armorer's clothing, or villagers wear a certain professions clothing by default.
-// Only Adult clothing is used in this, baby and child clothing remains unchanged.
-
-// Description for  shaderLocationsMap: 
-// If the camera entity has the specified trait, it'll apply the shader, and remove it when the current camera entity does not.
-// Requires `enablePlayerShaders` to be true to utilize this feature
-
 // Option for playerRendererBlacklist
+// Allows you to disable certain render elements of the player model if certain mods are present
+// Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
 "playerRendererBlacklist": {
     "firstperson": "arms",
     "epicfight": "all",
     "firstpersonmod": "arms"
 }
-
-// Description for playerRendererBlacklist:
-// Allows you to disable certain render elements of the player model if certain mods are present
-// Supported Values: arms, left_arm, right_arm, all, block_player, block_villager
 
 // A map of all possible tax items with their value in units.
 // Every item has the same chance of being picked, until taxes are fully paid off.
