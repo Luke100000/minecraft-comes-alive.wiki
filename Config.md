@@ -42,8 +42,8 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "infectionChanceDecreasePerLevel": 0.25,
 "infectionTime": 72000
 
-// Chances are usually given in percentages
-"chanceToHaveTwins": 2,
+// Fraction of babies being twins
+"twinBabyChance": 0.02f,
 
 // The amount of hearts required for marriage, engagement and bouquet
 "marriageHeartsRequirement": 100.0,
@@ -126,17 +126,17 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Amount of hearts required for a villager to appear on a tombstone. Doesn't apply to family members, since they will be added automatically
 "heartsRequiredToAutoSpawnGravestone": 10,
 
-// Every n villager will become a guard
-"guardSpawnRate": 6,
+// Fraction of villagers being guards.
+"guardSpawnFraction = 0.175f,
 
 // Control the amount of taxes villager provide and the time between when taxes are collected. taxSeason is in ticks
 "taxesFactor": 1.5,
 "taxSeason": 168000,
 
 // Once a minute, the village is updated. 5% of each update marriages, adventure spawns or births happen. 
-"marriageChance": 5,
-"adventurerAtInnChance": 5,
-"childrenChance": 5,
+"marriageChancePerMinute": 0.05,
+"adventurerAtInnChancePerMinute": 0.05,
+"villagerProcreationChancePerMinute": 0.05,
 
 // Bounty hunters Attack you once a day if you have a bad reputation
 "bountyHunterInterval": 24000,
@@ -147,8 +147,8 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "innSpawnsCultists": true,
 "innSpawnsWanderingTraders": true,
 
-// Percentage of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones
-"percentageOfVanillaVillages": 0,
+// Fraction of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones
+"fractionOfVanillaVillages": 0,
 
 // The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to // the village message
 "minimumBuildingsToBeConsideredAVillage": 3,
