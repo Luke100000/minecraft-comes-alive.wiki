@@ -129,8 +129,10 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Fraction of villagers being guards.
 "guardSpawnFraction = 0.175f,
 
-// Control the amount of taxes villager provide and the time between when taxes are collected. taxSeason is in ticks
+// Control the amount of taxes villager provide and the time between when taxes are collected.
 "taxesFactor": 1.5,
+
+// Every n ticks is a tax season
 "taxSeason": 168000,
 
 // Once a minute, the village is updated. 5% of each update marriages, adventure spawns or births happen. 
