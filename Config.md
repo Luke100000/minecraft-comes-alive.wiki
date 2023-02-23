@@ -101,7 +101,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "showNameTags": true,
 
 // Voices enable sound in general, vanilla voices use the vanilla sounds instead of the new
-"useMCAVoices": true,": false,
+"useMCAVoices": true,
 "useVanillaVoices": false,
 
 // Each interaction adds one fatigue, with each fatigue making the next interaction harder
