@@ -69,8 +69,8 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "greetHeartsThreshold": 75,
 "greetAfterDays": 1,
 
-// Villagerr percentage with biome-independent skin color
-"immigrantChance": 20,
+// Villager fraction with biome-independent skin color
+"geneticImmigrantChance": 20,
 
 // The chance a villager has one trait, with exponential less chance to have more
 "traitChance": 0.25,
@@ -149,7 +149,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "innSpawnsCultists": true,
 "innSpawnsWanderingTraders": true,
 
-// Fraction of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones
+// Fraction of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones, 0.5 would result in a fair mix.
 "fractionOfVanillaVillages": 0,
 
 // The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to // the village message
