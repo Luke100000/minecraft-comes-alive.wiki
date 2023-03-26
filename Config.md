@@ -5,6 +5,9 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "overwriteOriginalVillagers": true,
 "overwriteOriginalZombieVillagers": true,
 
+// Overwrite every Zombie with a zombie villager. Experimental, community requested.
+"overwriteAllZombiesWithZombieVillagers": false,
+
 // Add Modded Villagers to be converted into MCA villagers, if they are not converted already. Same for modded Zombie Villagers
 "moddedVillagerWhitelist": [],
 "moddedZombieVillagerWhitelist": [],
@@ -151,6 +154,9 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 
 // Fraction of villagers left as vanilla ones. 0 meaning all villagers will be converted to MCA ones, 0.5 would result in a fair mix.
 "fractionOfVanillaVillages": 0,
+
+// Fraction of vanilla zombie villagers.
+"fractionOfVanillaZombies": 0,
 
 // The minimum building amount to be considered as a village. Below the value village is considered as a settlement and will not print out the welcome to // the village message
 "minimumBuildingsToBeConsideredAVillage": 3,
