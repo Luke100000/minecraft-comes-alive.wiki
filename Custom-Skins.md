@@ -1,6 +1,8 @@
 # New Skin System
 MCA 7.0+ uses a new, layer-based skin system that allows combinations and genetics to work. Since the actual naked skin texture, as well as faces, are too hardcoded, you can only extend clothes and hairs.
 
+Check out this example pack: https://github.com/Luke100000/minecraft-comes-alive/tree/1.19.2/example/skins
+
 # Clothing
 Adding clothes is easy. Inside your resource pack, make sure following files exist:
 (as of 7.3.0 this file structure became optional but it's recommended to stick to it)
