@@ -129,6 +129,9 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 // Amount of hearts required for a villager to appear on a tombstone. Doesn't apply to family members, since they will be added automatically
 "heartsRequiredToAutoSpawnGravestone": 10,
 
+// The smarter door AI can open gates.
+"useSmarterDoorAI": false,
+
 // Fraction of villagers being guards.
 "guardSpawnFraction = 0.175f,
 
