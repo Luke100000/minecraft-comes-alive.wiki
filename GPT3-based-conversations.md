@@ -19,7 +19,7 @@ To stop a conversation, just leave.
 Do not share sensitive information, and keep in mind that everything you say may be used for evaluation or training.
 
 # Increase Conversation Limit
-The AI is expensive, and therefore is limited.
+The AI is expensive, and therefore rate limited. Your quota is reset once a hour and is enough for chitchatting or a dialogue once a while.
 You can easily extend that limit:
 * Make sure to have 7.4.0 (no release canditate) installed!
 * Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.
