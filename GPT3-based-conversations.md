@@ -25,7 +25,7 @@ You can easily extend that limit:
 * Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.
 * Then, ingame, type `/mca verify your@email.com`, using the same email as you use to login to Patreon
 * Enjoy a much higher limit!
-* If something fails, feel free to ping me on Discord at Conczin#0464
+* If something fails, feel free to ping me on Discord at `conczin`
 
 # Tune the intelligence
 In the config you will find a value `villagerChatAIIntelligence`, default 4. It controls the amount of information given to the AI, and thus the quality and price. If you do not care about that little bit of extra immersion you can decrease this value and talk longer before running into the cooldown.
