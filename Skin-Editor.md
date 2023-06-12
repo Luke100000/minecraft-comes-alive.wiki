@@ -1,7 +1,7 @@
 # Skin Library
 7.5.0 adds access to an online skin library where user can share and use custom clothing and hairstyles.
 
-[Sponsored by Zap Hosting](https://zap-hosting.com/01623b)
+[Sponsored by Zap Hosting](https://zap-hosting.com/mcaaffiliate)
 
 [![Sponsored by Zap Hosting](https://zap-hosting.com/interface/download/images.php?type=affiliate&id=317202)](https://zap-hosting.com/mcaaffiliate)
 
