@@ -3,7 +3,7 @@
 
 [Sponsored by Zap Hosting](https://zap-hosting.com/01623b)
 
-[![Sponsored by Zap Hosting](https://zap-hosting.com/interface/download/images.php?type=efficiency&id=1220)](https://zap-hosting.com/01623b)
+[![Sponsored by Zap Hosting](https://zap-hosting.com/interface/download/images.php?type=affiliate&id=317202)](https://zap-hosting.com/mcaaffiliate)
 
 ## Why logging in?
 You can browse and select assets without logging in, but for sharing stuff or liking content to add it to your personal collection requires authentication via Google. That avoids most spam without storing any sensitive user data.
