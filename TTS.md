@@ -10,4 +10,4 @@ Or via the config:
 "enableOnlineTTS": true,
 ```
 
-It works with 17 languages, however, only English is pre-generated. That means, if you encounter a language not used a lot, Villager may remain silent a lot of the times while the server is busy generating the missing files.
+It works with 17 languages, however, only English is pre-generated. That means, if you encounter a language not used a lot, Villager may remain silent a lot of the times while the server is busy generating the missing files. Also, English sounds the most natural.
