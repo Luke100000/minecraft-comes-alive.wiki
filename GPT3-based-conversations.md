@@ -25,6 +25,7 @@ To stop a conversation, just leave.
 The AI is expensive, and therefore rate limited. Your quota is reset once a hour and is enough for chitchatting or a dialogue once a while.
 You can easily extend that limit:
 * Head over to https://www.patreon.com/conczin/membership and select the `Fund the AI` pledge.
+  * Please allow up to 30 minutes for the transaction to confirm.
 * Then, ingame, type `/mca verify your@email.com`, using the same email as you use to login to Patreon
 * Enjoy a much higher limit!
 * If something fails, feel free to ping me on Discord at `conczin`
