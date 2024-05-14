@@ -32,6 +32,7 @@ You can easily extend that limit:
 
 # Commands
 You can use the `/mca chatAI` command to turn on the AI, and toggle between models using `/mca chatAI <model>`. Models have different characteristics, intelligence and price.
+* `conczin` - an in-house AI I experiment on. At the moment of writing it's a phi3. Very cheap.
 * `mistral-tiny` - very cheap, a bit dumb. English only.
 * `mistral-small` - default, English, French, Italian, German, Spanish
 * `gpt-3.5-turbo` - older default from openAI, roughly the same price as mistral-small
@@ -54,3 +55,21 @@ In the config you will find a value `villagerChatAIIntelligence`, default 4. It 
 * 3: Villager has more relations
 * 4: Villager knows buildings
 * 5: Villager knows about your advancements
+
+# Inworld AI integration
+
+Inworld allows you to create characters and chat with them, and thanks to [CSCMe](https://github.com/CSCMe) there is a MCA Integration as well:
+
+* Head over to [https://inworld.ai/](https://inworld.ai/) and make an account. The free plan is sufficient for casual usage.
+On the left, select "Integrations" and create an API key.
+* Copy the base64 encoded api key and paste it using quotes into the Minecarft command `/mca inworldAI keys "..."`
+* Create a character in Inworld.
+* Now, in Minecraft, type `/mca inworldAI addCharacter "VillagerName" "workspaces/default-abc123/characters/character_name"` to connect the villager with the given name with the character created in Inworld.
+
+From now on, chat as you would do with the classic ChatAI. Villagers not connected with Inworld will continue to use the classic ChatAI, if enabled.
+
+# Commands
+
+Currently, only the Inworld integration supports basic commands, like going home.
+
+`todo`
