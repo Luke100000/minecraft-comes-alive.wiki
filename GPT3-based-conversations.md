@@ -68,8 +68,23 @@ On the left, select "Integrations" and create an API key.
 
 From now on, chat as you would do with the classic ChatAI. Villagers not connected with Inworld will continue to use the classic ChatAI, if enabled.
 
-# Commands
+- The Inworld scenes feature is not supported
 
-Currently, only the Inworld integration supports basic commands, like going home.
+## Commands
+In order for your character to react to commands like "Follow me", "Stay here", you need to set up [goals](https://docs.inworld.ai/docs/tutorial-basics/goals/) for your character.
+You can simply copy the contents of the [inworldCharacterGoals.yaml](https://github.com/Luke100000/minecraft-comes-alive/blob/1.20.1-7.5/example/inworldCharacterGoals.yaml) file.
+It will make your character work with every supported command.
 
-`todo`
+### Customizing Command Triggers
+If you want to customize your goals and their triggers, here are some pointers:
+- The 'status-update' goal is for dynamic relationships. Do not change this if you want it to work. It tells the chatAI that you are its friend, enemy, lover, etc.
+- For triggers like "Follow me", make sure to include send_trigger: '[TRIGGER_NAME]' (example: send_trigger: 'wear-armor'). This is what actually informs your game that you asked the villager to wear its armor, etc. 
+- Training phrases for these actions are in the "intents" section of inworldCharacterGoals.yaml. Change these as you wish
+
+List of supported command:
+ -   Follow player
+ -   Move freely
+ -   Stay here
+ -   Wear armor
+ -   Stop wearing armor
+ -   Go home (can fail if home is not found)
