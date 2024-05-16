@@ -48,6 +48,8 @@ You can also provide your own endpoint and, when required, access token. For exa
 
 The token is sent to and stored on the server, do not execute that on untrusted servers!
 
+You may want to provide an additional, custom system prompt in the config `villagerChatAISystemPrompt`.
+
 # Tune the intelligence
 In the config you will find a value `villagerChatAIIntelligence`, default 4. It controls the amount of information given to the AI, and thus the quality and price. If you do not care about that little bit of extra immersion you can decrease this value and talk longer before running into the cooldown.
 * 1: Villager knows its traits and biome
