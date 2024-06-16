@@ -30,12 +30,14 @@ You can easily extend that limit:
 * Enjoy a much higher limit!
 * If something fails, feel free to ping me on Discord at `conczin`
 
-# Commands
-You can use the `/mca chatAI` command to turn on the AI, and toggle between models using `/mca chatAI <model>`. Models have different characteristics, intelligence and price.
-* `conczin` - an in-house AI I experiment on. At the moment of writing it's a phi3. Very cheap.
-* `mistral-tiny` - very cheap, a bit dumb. English only.
-* `mistral-small` - default, English, French, Italian, German, Spanish
-* `gpt-3.5-turbo` - older default from openAI, roughly the same price as mistral-small
+# Commands and Models
+You can use the `/mca chatAI default` command to turn on the AI, and toggle between models using `/mca chatAI <model>`. Models have different characteristics, intelligence and price.
+* `default` - An alias for the recommended model, currently Llama 70b
+* `llama3-70b` - Most expensive one and quite good and fast.
+* `llama3-8b` - Very cheap, a bit dumb.
+* `mistral-small` - English, French, Italian, German, Spanish. Likes to talk a lot. A bit cheaper than llama3 70b.
+* `gpt-3.5-turbo` - Older default from openAI, roughly the same price as mistral-small.
+* `conczin` - An in-house AI I experiment on. At the moment of writing it's a phi3. Cheap and slow.
 
 Depending on usage I may provide access to additional models.
 
