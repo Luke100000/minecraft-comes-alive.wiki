@@ -67,7 +67,7 @@ In the config you will find a value `villagerChatAIIntelligence`, default 4. It 
 Inworld allows you to create characters and chat with them, and thanks to [CSCMe](https://github.com/CSCMe) there is a MCA Integration as well:
 
 * Head over to [https://inworld.ai/](https://inworld.ai/) and make an account. The free plan is sufficient for casual usage.
-On the left, select "Integrations" and create an API key.
+On the left, select "Integrations" and create an Runtime API key.
 * Copy the base64 encoded api key and paste it using quotes into the Minecarft command `/mca inworldAI keys "..."`
 * Create a character in Inworld.
 * Now, in Minecraft, type `/mca inworldAI addCharacter "VillagerName" "workspaces/default-abc123/characters/character_name"` to connect the villager with the given name with the character created in Inworld.
