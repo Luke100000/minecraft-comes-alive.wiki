@@ -9,6 +9,7 @@ The configuration file is available under `.minecraft/config/mca.json`. Delete t
 "overwriteAllZombiesWithZombieVillagers": false,
 
 // Add Modded Villagers to be converted into MCA villagers, if they are not converted already. Same for modded Zombie Villagers
+// Modded villagers must extend from class Villager, e.g.: Guard Villagers do not and thus can not be converted.
 "moddedVillagerWhitelist": [],
 "moddedZombieVillagerWhitelist": [],
 
