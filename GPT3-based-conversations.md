@@ -71,6 +71,7 @@ On the left, select "Integrations" and create an Runtime API key.
 * Copy the base64 encoded api key and paste it using quotes into the Minecarft command `/mca inworldAI keys "..."`
 * Create a character in Inworld.
 * Now, in Minecraft, type `/mca inworldAI addCharacter "VillagerName" "workspaces/default-abc123/characters/character_name"` to connect the villager with the given name with the character created in Inworld.
+  * Notice the quotes here! Strings with special characters need quotes!
 
 From now on, chat as you would do with the classic ChatAI. Villagers not connected with Inworld will continue to use the classic ChatAI, if enabled.
 
