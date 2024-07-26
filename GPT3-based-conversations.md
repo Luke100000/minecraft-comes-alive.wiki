@@ -62,6 +62,8 @@ In the config you will find a value `villagerChatAIIntelligence`, default 4. It 
 
 # Inworld AI integration
 
+* **At the moment of writing, self-serve is no more and you can not obtain a token anymore.**
+
 *Requires MCA 7.5.15+ for 1.20.1+!*
 
 Inworld allows you to create characters and chat with them, and thanks to [CSCMe](https://github.com/CSCMe) there is a MCA Integration as well:
