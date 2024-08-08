@@ -37,7 +37,6 @@ You can use the `/mca chatAI default` command to turn on the AI, and toggle betw
 * `llama3-8b` - Very cheap, a bit dumb.
 * `mistral-small` - English, French, Italian, German, Spanish. Likes to talk a lot. A bit cheaper than llama3 70b.
 * `gpt-3.5-turbo` - Older default from openAI, roughly the same price as mistral-small.
-* `conczin` - An in-house AI I experiment on. At the moment of writing it's a phi3. Cheap and slow.
 
 Depending on usage I may provide access to additional models.
 
