@@ -33,9 +33,11 @@ You can extend that limit:
 # Commands and Models
 You can use the `/mca chatAI default` command to turn on the AI and toggle between models using `/mca chatAI <model>`. Models have different characteristics, intelligence and price.
 * `default` - An alias for the recommended model.
-* `llama3-70b` - Most expensive one and quite good and fast.
-* `llama3-8b` - Very cheap, a bit dumb.
-* `mistral-small` - English, French, Italian, German, Spanish. Likes to talk a lot. A bit cheaper than llama3 70b.
+* `llama3.1-70b`, `llama3-70b` - Most expensive one and quite good and fast.
+* `llama3.1-8b`, `llama3-8b` - Very cheap, a bit dumb.
+* `mixtral-8x7b` - English, French, Italian, German, Spanish. Likes to talk a lot. A bit cheaper than llama3 70b.
+* `gemma2-9b` - Apparently quite good for roleplaying.
+* `horde` - A random >7B model from the [AI Horde](https://aihorde.net/). Crowdsourced!
 * `gpt-4o-mini` - the Currently best model from OpenAI, average price.
 * `gpt-3.5-turbo` - Older default from OpenAI, deprecated, will point to gpt-4o-mini soon.
 
