@@ -5,7 +5,7 @@ One funny feature of MCA is the AI-based conversation. For privacy reasons, it i
 ```json
 "enableVillagerChatAI": true,
 ```
-Or via command in the command section.
+Or via command in the [command section](https://github.com/Luke100000/minecraft-comes-alive/wiki/GPT3-based-conversations#commands-and-models).
 
 Then, the AI waits until the player starts a conversation by saying the name of the villager out loud. E.g.
 ```
