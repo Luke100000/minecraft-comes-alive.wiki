@@ -105,6 +105,5 @@ Mods that also change how villagers work might cause issues. Please refer to the
 
 **Known incompatibilities**
 
-* [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
-* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on)
-* [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers)
+* [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (Custom MCA player models will be disabled)
+* [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers) (Villagers get converted when placed down)
