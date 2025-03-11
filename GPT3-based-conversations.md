@@ -85,7 +85,7 @@ Inworld allows you to create characters and chat with them, and thanks to [CSCMe
 
 * Head over to [https://inworld.ai/](https://inworld.ai/) and make an account. The free plan is enough for casual usage.
 On the left, select "Integrations" and create a Runtime API key.
-* Copy the base64 encoded API key and paste it using quotes into the Minecarft command `/mca inworldAI keys "..."`
+* Copy the base64 encoded API key and paste it using quotes into the Minecraft command `/mca inworldAI keys "..."`
 * Create a character in Inworld.
 * Now, in Minecraft, type `/mca inworldAI addCharacter "VillagerName" "workspaces/default-abc123/characters/character_name"` to connect the villager with the given name with the character created in Inworld.
   * Notice the quotes here! Strings with special characters need quotes!
