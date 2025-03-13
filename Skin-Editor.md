@@ -1,9 +1,5 @@
 # Skin Library
-7.5.0 adds access to an online skin library where user can share and use custom clothing and hairstyles.
-
-[Sponsored by Zap Hosting](https://zap-hosting.com/mcaaffiliate)
-
-[![Sponsored by Zap Hosting](https://github.com/Luke100000/minecraft-comes-alive/assets/7905977/10342f7c-6bc1-424b-82bc-f03a3a59e440)](https://zap-hosting.com/mcaaffiliate)
+7.5.0 adds access to an online skin library where users can share and use custom clothing and hairstyles.
 
 ## Why logging in?
 You can browse and select assets without logging in, but for sharing stuff or liking content to add it to your personal collection requires authentication via Google. That avoids most spam without storing any sensitive user data.
