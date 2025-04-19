@@ -3,15 +3,19 @@ MCA 7.0+ uses a new, layer-based skin system that allows combinations and geneti
 
 Check out this example pack: https://github.com/Luke100000/minecraft-comes-alive/tree/1.19.2/example/skins
 
+# Installation
+
+The pack consists both of assets and data and thus needs to be installed both as a datapack (in the worlds data directory, or in the servers datapack folder) and as a resource pack.
+
 # Clothing
-Adding clothes is easy. Inside your resource pack, make sure following files exist:
-(as of 7.3.0 this file structure became optional but it's recommended to stick to it)
+Adding clothes is easy. Inside your resource pack, make sure the following files exist:
+(as of 7.3.0 this file structure became optional, but it's recommended to stick to it)
 
 `assets/[yourNamespace]/skins/clothing/[type]/[gender]/[profession]/[nr].png`
 * `yourNamespace` is your pack id
 * `type` is either `normal` or `zombie`, and you should have both variants.
 * `gender` is either `male`, `female` or `neutral` if the clothes should be worn by both genders.
-* `profession` is the profession without namespace, e.g. `armorer` or `none`
+* `profession` is the profession without a namespace, e.g. `armorer` or `none`
 * `nr` is a number, starting by 0
 
 Skins are 64px by 64px Steve format files, only the clothes. The second layer is supported.
@@ -51,7 +55,7 @@ For example:
 ```
 
 # Hair
-Hair is similar. Inside your resource pack, make sure following files exist:
+Hair is similar. Inside your resource pack, make sure the following files exist:
 
 `assets/[yourNamespace]/skins/hair/[gender]/[nr].png`
 `assets/[yourNamespace]/skins/hair/[gender]/[nr]_overlay.png` (optional)
@@ -64,4 +68,4 @@ And inside your datapack:
 
 `data/[yourNamespace]/skins/hair/[gender].json`
 
-Settings are the same as for clothing but lacks profession.
+Settings are the same as for clothing but lack profession.
