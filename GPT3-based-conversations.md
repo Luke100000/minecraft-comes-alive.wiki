@@ -67,14 +67,6 @@ You may want to provide an additional, custom system prompt in the config `villa
 
 If you want to implement your own session-based endpoint, ping me on Discord. MCA provides undocumented session data.
 
-# Tune the intelligence
-In the config you will find a value `villagerChatAIIntelligence`, default 4. It controls the amount of information given to the AI, and thus the quality and price. If you do not care about that little bit of extra immersion you can decrease this value and talk longer before running into the cooldown.
-* 1: Villager knows its traits and biome
-* 2: Villager knows relations
-* 3: Villager has more relations
-* 4: Villager knows buildings
-* 5: Villager knows about your advancements
-
 # Inworld AI integration
 
 * **At the moment of writing, self-serve is no more and you can not obtain a token anymore.**
