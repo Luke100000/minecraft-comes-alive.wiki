@@ -1,15 +1,19 @@
 # TTS
 
-Since version 7.5.13, an online TTS is available directly in the mod, no further resource packs required.
+Since version 7.5.13, an online TTS is available directly in the mod; no further resource-packs are required.
 However, it requires an internet connection.
 
-`/mca TTS enable true` to turn it on, when in Singleplayer.
+* `/mca tts default` to turn it on, when in Singleplayer.
 
 Or via the config:
 ```json
 "enableOnlineTTS": true,
+"onlineTTSModel": "default",
 ```
 
-It works with 17 languages, however, only English is pre-generated. That means, if you encounter a language not used a lot, Villager may remain silent a lot of the times while the server is busy generating the missing files. Also, English sounds the most natural.
+Following models are available:
 
-It does NOT work with the chatAI, as the TTS processing does not run at realtime.
+* `default`: Supports 17 languages with decent quality, but does **not** speak ChatAI's output aloud.
+* `realtime`: Faster with lower quality, but compatible with ChatAI.
+* `elevenlabs`: Uses ElevenLabs' high-quality TTS. Requires setting `elevenlabsPrivateAPIkey` in the config.
+* `player2`: Uses [Player2](https://player2.game/)'s TTS model. (Requires their client to be running!)
