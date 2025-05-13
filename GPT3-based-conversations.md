@@ -39,6 +39,7 @@ I recommend sticking to the default from one of the providers here:
 * `openai` - The recommended model provided by OpenAI
 * `groq` - The recommended model provided by Groq
 * `horde` - A random >7B model from the [AI Horde](https://aihorde.net/). Crowdsourced!
+* `player2` - Use [Player2](https://player2.game/)'s backend.
 
 Or, if you want even more control:
 * `mistral-small` - Perfect "in the middle" model.
@@ -49,14 +50,18 @@ Or, if you want even more control:
 
 Depending on usage, I may provide access to additional models.
 
-# Long-term memory
+# Long-term Memory
 
 The default server comes with a experimental Long-term memory (7.5.19+), it is disabled by default. Turn it on in the config via `villagerChatAIUseLongTermMemory`, and optionally server-wide as well with `villagerChatAIUseSharedLongTermMemory`.
 A compressed version of your dialogues is stored on the server!
 
-# Custom endpoints
+# TTS
+
+[Check this!](https://github.com/Luke100000/minecraft-comes-alive/wiki/TTS).
+
+# Custom Endpoints
 Advanced usage!
-You can also provide your own endpoint and, when required, access token. For example (quote the url!)
+You can also provide your own endpoint and, when required, access token. For example (quote the URL!)
 
 * `/mca chatAI gpt-3.5-turbo "https://api.openai.com/v1/chat/completions" "secret_key"`
 * `/mca chatAI mistral-small "https://api.mistral.ai/v1/chat/completions" "secret_key"`
@@ -69,8 +74,10 @@ If you want to implement your own session-based endpoint, ping me on Discord. MC
 
 # Inworld AI integration
 
-* **At the moment of writing, self-serve is no more and you can not obtain a token anymore.**
+* **At the moment of writing, self-serve is no more and you cannot get a token anymore.**
 
+<details>
+  <summary>Click to expand</summary>
 *Requires MCA 7.5.15+ for 1.20.1+!*
 
 Inworld allows you to create characters and chat with them, and thanks to [CSCMe](https://github.com/CSCMe) there is a MCA Integration as well:
@@ -104,3 +111,5 @@ List of supported commands:
  -   Wear armor
  -   Stop wearing armor
  -   Go home (can fail if home is not found)
+
+</details>
