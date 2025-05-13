@@ -57,7 +57,7 @@ A compressed version of your dialogues is stored on the server!
 
 # TTS
 
-[Check this!](https://github.com/Luke100000/minecraft-comes-alive/wiki/TTS).
+[Check this!](https://github.com/Luke100000/minecraft-comes-alive/wiki/TTS)
 
 # Custom Endpoints
 Advanced usage!
@@ -74,7 +74,7 @@ If you want to implement your own session-based endpoint, ping me on Discord. MC
 
 # Inworld AI integration
 
-* **At the moment of writing, self-serve is no more and you cannot get a token anymore.**
+* **At the moment of writing, self-serve is no more and you cannot get a token.**
 
 <details>
   <summary>Click to expand</summary>
@@ -82,7 +82,7 @@ If you want to implement your own session-based endpoint, ping me on Discord. MC
 
 Inworld allows you to create characters and chat with them, and thanks to [CSCMe](https://github.com/CSCMe) there is a MCA Integration as well:
 
-* Head over to [https://inworld.ai/](https://inworld.ai/) and make an account. The free plan is enough for casual usage.
+* Head over to [https://inworld.ai/](https://inworld.ai/) and make an account.
 On the left, select "Integrations" and create a Runtime API key.
 * Copy the base64 encoded API key and paste it using quotes into the Minecraft command `/mca inworldAI keys "..."`
 * Create a character in Inworld.
