@@ -23,6 +23,9 @@ If your skin is illegal in certain countries or is inappropriate to a significan
 * Explicit Adult Content: Skins that feature explicit sexual or pornographic material.
 * Endorsement or Impersonation of Public Figures: Let's stay within Minecraft. No public figures related to political or otherwise inappropriate topics.
 
+### 3) Respect copyright
+If you do not own the asset, ask for permission first! For attribution licences, add the artists name in the assets title, e.g., "Cleora's Wizard Robe".
+
 ### But what about invalid skins?
 Invalid skins (that is, assets containing skins and thus not working as clothing) are not strictly forbidden but automatically hidden by default. But this auto flagging tends to fail. You can help by reporting it as "Invalid Texture".
 
