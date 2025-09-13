@@ -41,15 +41,6 @@ I recommend sticking to the default from one of the providers here:
 * `horde` - A random >7B model from the [AI Horde](https://aihorde.net/). Crowdsourced!
 * `player2` - Use [Player2](https://player2.game/)'s backend.
 
-Or, if you want even more control:
-* `mistral-small` - Perfect "in the middle" model.
-* `llama3.3-70b`, `llama3-70b` - Most expensive one and quite good and fast.
-* `llama3.1-8b`, `llama3-8b` - Very cheap, a bit dumb.
-* `gemma2-9b` - Apparently quite good for roleplaying.
-* `gpt-4o-mini` - the Currently best model from OpenAI, average price.
-
-Depending on usage, I may provide access to additional models.
-
 # Long-term Memory
 
 The default server comes with a experimental Long-term memory (7.5.19+), it is disabled by default. Turn it on in the config via `villagerChatAIUseLongTermMemory`, and optionally server-wide as well with `villagerChatAIUseSharedLongTermMemory`.
