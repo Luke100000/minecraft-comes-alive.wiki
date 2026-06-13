@@ -16,3 +16,12 @@ For everyone's sanity and to ensure that as many mods as possible run on the sam
 * **Port** means it is a version currently being ported, and it may be replaced by another version at any time. I do not recommend using the newest major version for modding.
 
 For guidance on what version have traction and should be picked, check out https://rinthex.conczin.net/versions
+
+
+## For Developers
+
+I'm always happy to receive help, but please sync first before porting anything because:
+
+* I port features forward only, starting from the lowest supported branch. For example, if 1.20.1 is supported, I add fixes/features there first, then propagate them upwards to 1.21.1, etc. If a feature is added directly to 1.21.1, it either forces dropping 1.20.1 into LTS or creates an annoying, conflict-heavy backport.
+* I will not port or accept ports to irrelevant versions. About 40% of the work is the port itself; the other 60% is testing and maintenance, which would fall back on me.
+* Do not mix ports with feature/bugfix PRs.
