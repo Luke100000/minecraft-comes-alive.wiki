@@ -6,10 +6,13 @@ To understand the scale: if every mod had to update to every patch, and a single
 
 For everyone's sanity and to ensure that as many mods as possible run on the same version, the following versions are currently supported by me and most other modders:
 
-| Version | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 |
-|---------|--------|--------|--------|--------|--------|
-| Status  | LTS    | LTS    | LTS    | Active | Dev    |
+| Version | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 26.1.2 |
+|---------|--------|--------|--------|--------|--------|--------|
+| Status  | LTS    | LTS    | LTS    | Active | Dev    | Port   |
 
-* **LTS** means it will only receive very crucial bug fixes.
-* **Active** means this is the recommended version and will receive new features.
-* **Dev** means it is a version currently being ported, and it may be replaced by another version at any time. For example, 1.21.1 may be replaced by 1.21.4 at any moment. Therefore, I do not recommend using the newest major version for modding.
+* **LTS** will only receive very crucial bug fixes.
+* **Active** is the recommended version which receives fixes and features, but no new mods. Use it for a stable modding experience.
+* **Dev** receives new mods or larger feature updates which makes backporting too painful.
+* **Port** means it is a version currently being ported, and it may be replaced by another version at any time. I do not recommend using the newest major version for modding.
+
+For guidance on what version have traction and should be picked, check out https://rinthex.conczin.net/versions
