@@ -12,9 +12,11 @@ If you are making a resource pack, start with the guide for the part you want to
 
 If you would rather create and preview clothing or hairstyles in game, see [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor).
 
-# What needs a datapack?
+# Server data and client textures
 
-Clothing and hairstyles are registered by server-side JSON, so a normal custom pack for either of them has two parts:
+MCA treats appearance identity as server-owned data. Clothing, hairstyles, body skins, and eye styles are registered by server-side JSON, while the PNG files themselves remain client resources.
+
+A normal custom appearance pack therefore has two parts:
 
 * a **resource pack** containing the PNG textures
 * a **datapack** containing the JSON entries
@@ -23,7 +25,9 @@ For single player, put the resource pack in the normal `resourcepacks` folder an
 
 For a server, the server needs the datapack and players need the matching resource pack.
 
-Custom eyes are different. They are loaded from resource data and only need a resource pack.
+The server's effective appearance catalog is the source of truth. MCA synchronizes that catalog to clients when they join and after a successful datapack reload, and also when server-managed library clothing or hair changes. Clients use that synchronized catalog for the editor and rendering instead of independently deciding which appearance IDs exist.
+
+A client resource pack may still replace the PNG for an existing ID without changing server data. To add a new selectable or inheritable appearance ID, add the matching server-side JSON entry as well.
 
 # Texture size
 

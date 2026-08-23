@@ -6,7 +6,7 @@ It is **not intended for complete player skins**. Clothing uploads should contai
 
 If you are making a normal resource pack instead of publishing through the library, see [Custom Clothing](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Clothing) and [Custom Hairstyles](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Hairstyles).
 
-Custom eye textures use a separate resource-pack format and are not uploaded through the clothing and hairstyle library. See [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures).
+Custom eye textures are not uploaded through the clothing and hairstyle library. A custom eye uses server-side catalog JSON plus a matching client PNG, like MCA's other server-authoritative appearance entries. See [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures).
 
 ## Library rules
 

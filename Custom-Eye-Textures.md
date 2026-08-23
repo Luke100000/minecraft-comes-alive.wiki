@@ -3,7 +3,7 @@
 [← Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures)
 
 > [!WARNING]
-> This eye texture format is not released yet. This page documents the upcoming format so resource pack authors can prepare for it. Details may still change before release.
+> This eye texture format is not released yet. This page documents the upcoming format so pack authors can prepare for it. Details may still change before release.
 
 MCA can recolor selected pixels in a custom villager eye while leaving the rest of the PNG exactly as painted.
 
@@ -19,23 +19,23 @@ There is no separate fixed-color alpha marker.
 2. Put it at `assets/[yourNamespace]/skins/face/normal/my_eye.png`.
 3. Leave fixed pixels at normal alpha `255`.
 4. Set tintable iris pixels to alpha `254` and use one RGB channel for their tone.
-5. Add the texture to `assets/[yourNamespace]/eyes/normal.json`.
-6. Reload resource packs with `F3 + T` or restart the game.
+5. Add the eye definition to `data/[yourNamespace]/skins/eyes/normal.json`.
+6. Reload server data with `/reload` (or restart the server). MCA automatically synchronizes the updated eye catalog to connected clients. Reload the resource pack with `F3 + T` if the PNG itself changed.
 
 That is enough for a normal custom eye. You do not need separate PNGs for blue, green, brown, or custom RGB eyes.
 
 # File structure
 
-A simple resource pack can look like this:
+A custom eye has two parts: server-owned catalog data and the client texture it points to.
 
 ```
-assets/example/eyes/normal.json
+data/example/skins/eyes/normal.json
 assets/example/skins/face/normal/my_eye.png
 ```
 
-`example` is your resource pack namespace.
+`example` is your namespace. The JSON belongs in a datapack/server-data source; the PNG belongs in a resource pack/client-assets source. A modpack can ship both together.
 
-Add the eye to `assets/example/eyes/normal.json`:
+Add the eye to `data/example/skins/eyes/normal.json`:
 
 ```json
 {
@@ -47,6 +47,12 @@ Add the eye to `assets/example/eyes/normal.json`:
 ```
 
 Keep `replace` set to `false` if you only want to add eyes. Setting it to `true` replaces eyes loaded before this file.
+
+The server is the source of truth for this catalog. It uses these definitions for random eye assignment, editor validation, disabled-eye rules, inheritance validity, and the list synchronized to clients. Clients only need the matching PNGs to render the IDs selected by the server.
+
+MCA sends the **full effective appearance catalog** to clients when they join and after a successful datapack reload. This is the same synchronization model used for MCA clothing, body skins, and hairstyles. A client does not merge locally invented eye IDs into the server list, so server additions, replacements, removals, and disabled entries remain authoritative.
+
+If an already-loaded villager stores an eye ID that is no longer available after a datapack reload, the server deterministically replaces it with a valid eye from the effective catalog and stores that replacement. If a broken pack leaves the normal eye catalog empty, MCA keeps one built-in default eye available as a safety fallback.
 
 # Painting the PNG
 
@@ -135,9 +141,13 @@ Paint that PNG normally. It does not need any alpha `254` pixels.
 
 You do not need `fixed_color` for an ordinary tintable eye. Normal alpha `255` pixels in a tintable eye already keep their painted colors.
 
-# Gender-specific eyes
+# Eye categories and inheritance
 
-If an eye should only be available to one gender, use an object instead of a plain texture string:
+Every villager stores one eye texture ID. Eye style is separate from genetic eye color: children inherit one parent's eye texture, while their natural eye color is inherited through MCA's eye-color genetics.
+
+The server uses `gender` when randomly choosing eyes for newly created villagers and the editor uses it as a browsing category. It does not invalidate an already stored or inherited eye when the villager has another gender.
+
+Use an object when you want an eye grouped under a specific editor filter:
 
 ```json
 {
@@ -155,7 +165,27 @@ If an eye should only be available to one gender, use an object instead of a pla
 }
 ```
 
-Valid values are `female`, `male`, and `neutral`. You can also leave `gender` out if the eye should be available normally.
+Valid values are `female`, `male`, and `neutral`. Leaving `gender` out makes the eye neutral.
+
+You can also set an optional `chance` value on an eye definition. It defaults to `1.0` and controls its relative weight when the server assigns an eye to a newly created villager:
+
+```json
+{
+  "id": "example:skins/face/normal/my_eye.png",
+  "gender": "neutral",
+  "chance": 0.5
+}
+```
+
+Because the catalog is server-owned, custom eyes declared by a server datapack can be assigned to fresh villagers and inherited normally. Children inherit one parent's exact eye texture ID; the eye's natural color and brightness remain separate inherited genetics.
+
+A resource pack by itself can still repaint an existing registered eye ID. It cannot create a new genetically meaningful eye identity without the corresponding server-side catalog entry.
+
+# Existing 1.21.1 worlds
+
+The finalized eye system migrates directly from the shipped 1.21.1 MCA data format to the new one. Production data version `1` is upgraded to version `2`; intermediate development-only formats are not part of the migration path.
+
+Old 1.21.1 villagers stored their eye appearance through the `FACE` gene. During migration MCA converts that legacy value into the new stored eye texture and initializes the new eye-color genetics, then removes the old `GeneFace` value. Existing eye style therefore remains represented after upgrading while future children use the new eye-texture inheritance model.
 
 # Advanced: custom tone overrides
 
@@ -185,9 +215,9 @@ The key, here `#53351d`, is the exact eye color selected by the villager. If tha
 
 All colors use `#RRGGBB` format, and each override needs `shadow`, `primary`, and `highlight`.
 
-# Existing resource-pack eyes
+# Existing eye PNGs
 
-Existing eye textures are still supported.
+Existing eye PNG artwork is still supported once its texture ID is declared in the server eye catalog.
 
 If a PNG has no alpha `254` pixels and is not registered with `"fixed_color": true`, MCA treats it as an old-style eye texture. The legacy system guesses the sclera, iris, and details from the painted colors.
 
@@ -201,3 +231,4 @@ That compatibility path is useful for existing packs, but the guess can be ambig
 * Do not create separate eye PNGs just for different eye colors; MCA supplies the color at runtime.
 * Use `"fixed_color": true` only when the entire eye should ignore villager eye colors.
 * Use `"replace": false` unless you intentionally want to replace the existing eye list.
+* Put eye definitions in `data/<namespace>/skins/eyes/`; keep the PNGs in `assets/<namespace>/skins/face/`.
