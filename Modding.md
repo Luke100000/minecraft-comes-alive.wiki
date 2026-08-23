@@ -60,6 +60,14 @@ Using a separate game directory keeps worlds, configs, mods, and logs from diffe
 
 ![Minecraft launcher profile settings](https://github.com/user-attachments/assets/cc137b36-eafa-4ec7-adcb-a08d06be307a)
 
+In the vanilla launcher profile settings:
+
+1. Select the loader version you installed.
+2. Use a separate game directory for the profile.
+3. Under More Options, around **6 GB of allocated memory** is a reasonable starting point for a larger modded profile. Do not allocate more memory than your system can comfortably spare.
+
+![Minecraft launcher More Options settings](https://github.com/user-attachments/assets/874f7b25-3f51-480c-833d-af879cf8a1de)
+
 Start the profile once before adding a large mod list. This creates the normal folders such as `mods`, `config`, and `logs`.
 
 # Adding mods

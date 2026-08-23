@@ -7,6 +7,7 @@
 * [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
 * [Dialogues](https://github.com/Luke100000/minecraft-comes-alive/wiki/Dialogues)
 * [Gifts](https://github.com/Luke100000/minecraft-comes-alive/wiki/Gifts)
+* [Compatibility](https://github.com/Luke100000/minecraft-comes-alive/wiki/Compatibility)
 * [Custom Rumors and Destiny Structures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Rumors-and-Destiny-Structures)
 * [Modding](https://github.com/Luke100000/minecraft-comes-alive/wiki/Modding)
 * [Porting](https://github.com/Luke100000/minecraft-comes-alive/wiki/Porting)

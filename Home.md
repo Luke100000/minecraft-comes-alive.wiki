@@ -15,6 +15,7 @@ This GitHub Wiki is mainly for technical information, configuration, resource pa
 | [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config) | MCA configuration options |
 | [Dialogues](https://github.com/Luke100000/minecraft-comes-alive/wiki/Dialogues) | Custom dialogue data |
 | [Gifts](https://github.com/Luke100000/minecraft-comes-alive/wiki/Gifts) | Custom gift values and gift data |
+| [Compatibility](https://github.com/Luke100000/minecraft-comes-alive/wiki/Compatibility) | Built-in compatibility resources and known mod conflicts |
 | [Modding](https://github.com/Luke100000/minecraft-comes-alive/wiki/Modding) | Installing MCA and choosing the correct Minecraft version and loader |
 
 # Community wiki
@@ -63,8 +64,14 @@ The community wiki is maintained separately and may not always match the latest 
 
 **A:** Yes. Several MCA systems are data driven. The technical pages in this wiki document the formats that are intended for pack authors.
 
+**Q: Do regular villagers still exist?**
+
+**A:** Only on existing worlds.
+
+**Q: Polygamy?**
+
+**A:** MCA does not provide polygamy directly. Use a third-party addon if you want that functionality.
+
 # Compatibility
 
-MCA works alongside many other mods, but mods that replace villagers, rewrite villager rendering, or heavily modify villager AI can conflict with it.
-
-If you find a reproducible compatibility problem, include your Minecraft version, MCA version, mod loader, full mod list, and `logs/latest.log` when reporting it.
+MCA works alongside many other mods, but some integrations and conflicts need their own notes. See the [Compatibility](https://github.com/Luke100000/minecraft-comes-alive/wiki/Compatibility) page for the built-in compatibility list and known incompatibilities.
