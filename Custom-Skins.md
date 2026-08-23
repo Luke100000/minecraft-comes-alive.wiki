@@ -1,5 +1,7 @@
 # New Skin System
-MCA 7.0+ uses a new, layer-based skin system that allows combinations and genetics to work. Since the actual naked skin texture, as well as faces, are too hardcoded, you can only extend clothes and hairs.
+MCA 7.0+ uses a new, layer-based skin system that allows combinations and genetics to work. The actual naked skin texture and most face parts are still hardcoded, but resource packs can extend clothes, hair, and eyes.
+
+Eyes use their own tinting format. See [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures) for the file layout and examples.
 
 Check out this example pack: https://github.com/Luke100000/minecraft-comes-alive/tree/1.19.2/example/skins
 
