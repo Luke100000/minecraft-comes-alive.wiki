@@ -75,11 +75,11 @@ Pixels with alpha `254` use one RGB channel to choose a tone:
 
 Exactly one RGB channel must be above zero on a tintable pixel. The value of that channel controls the strength of the pixel from `1` to `255`.
 
-This diagram is only a channel legend. It is not meant to show the shape or placement of an MCA eye:
+Here is a real MCA eye that uses all three tint channels. The left side is the actual marked PNG. The right side is the same eye rendered with a blue eye color:
 
-![Two example eyes showing red shadow, green primary, and blue highlight mask pixels](images/custom-eye-channel-example.png)
+![A real MCA eye showing its marked PNG beside the rendered blue eye](images/custom-eye-three-tone-example.png)
 
-Red becomes the shadow tone, green becomes the main eye color, and blue becomes the highlight. The white blocks are just a simple fixed background so the mask pixels are easy to see.
+In the marked PNG, red pixels become the shadow, green pixels become the main eye color, and blue pixels become the highlight. The white, gray, and black pixels are fixed and keep their painted color. This example comes from MCA's `female/0.png` eye and is only enlarged here so the pixels are easier to see.
 
 Some useful examples:
 
