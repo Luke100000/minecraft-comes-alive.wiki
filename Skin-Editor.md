@@ -1,57 +1,77 @@
-# Clothing and Hairstyle Library
-7.5.0 adds access to an online skin library where users can share and use custom clothing and hairstyles.
-It is NOT intended for full skins!
+# Skin Editor and Library
 
-## Rules
-To ensure this public library stays enjoyable for everyone, here are the two basic rules uploader has to follow, and users are encouraged to enforce using reports (Show details using the triple dot → report icon → "Against Rules").
+MCA includes an in-game editor and online library for creating, previewing, sharing, and using custom clothing and hairstyles.
 
-### 1) Minimal effort
-The asset should show at least minimal quality, that is, resemble at least roughly a piece of clothing / haircut.
+It is **not intended for complete player skins**. Clothing uploads should contain clothing only, and hairstyle uploads should contain hair only.
 
-Forbidden skins are, for example:
-* It's not a skin at all
-* The face is visible on a haircut, thus looking absolutely off when tinted with the hair color
-* Random lines or errors
+If you are making a normal resource pack instead of publishing through the library, see [Custom Clothing](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Clothing) and [Custom Hairstyles](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Hairstyles).
 
-### 2) Nothing inappropriate
-If your skin is illegal in certain countries or is inappropriate to a significant number of people, it's forbidden.
+Custom eye textures use a separate resource-pack format and are not uploaded through the clothing and hairstyle library. See [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures).
+
+## Library rules
+
+The public library is shared by everyone, so uploaded textures should be usable as MCA clothing or hair and should follow the rules below. You can report a library entry from its details menu if it breaks these rules.
+
+### 1. Upload a usable texture
+
+The upload should clearly be a piece of clothing or a hairstyle and should work as that layer in game.
+
+Examples of invalid uploads include:
+
+* random lines or test images
+* a complete player skin uploaded as clothing
+* a hairstyle that still contains the face or skin
+* obvious texture errors that make the asset unusable
+
+### 2. Keep uploads appropriate
+
+Do not upload content that is illegal or clearly inappropriate for the public library.
 
 * Offensive Content: Skins that promote hate speech, racism, sexism, or any form of discrimination.
 * Violence or Gore: Skins that contain excessively violent or gory imagery.
 * Explicit Adult Content: Skins that feature explicit sexual or pornographic material.
-* Endorsement or Impersonation of Public Figures: Let's stay within Minecraft. No public figures related to political or otherwise inappropriate topics.
-* Content which would be illegal in your, or any EU country.
+* impersonation or endorsement of public figures in political or otherwise inappropriate contexts
+* content that would be illegal to distribute
 
-### 3) Respect copyright
-If you do not own the asset, ask for permission first! For attribution licences, add the artists’ name in the assets’ title, e.g., "Cleora's Wizard Robe".
+### 3. Respect copyright
 
-### But what about invalid skins?
-Invalid skins (that is, assets containing skins and thus not working as clothing) are not strictly forbidden but automatically hidden by default. But this auto flagging tends to fail. You can help by reporting it as "Invalid Texture".
+Only upload assets you created or have permission to share. If a license requires attribution, include the artist's name in the asset title or description.
 
-## Create Clothing
-Drag and drop either premade clothing or a vanilla skin into the library. Legacy 32px skins and Slim formats will get converted. Now make sure the skin only contains the clothing; **no face, no skin, no hair**. Please set meta-info like name and profession. Hit publish and optionally tag your content (e.g.: medieval, modern, ...) so it's easier to find.
+### Invalid textures
 
-Your initial skin (left) should then look like the right one.
+The library can hide textures that look like full skins instead of clothing or hairstyles, but automatic detection is not perfect. Report an entry as an invalid texture if it cannot be used correctly as its listed type.
+
+## Create clothing
+
+Drag and drop premade clothing or a vanilla skin into the editor. Legacy 32px skins and slim-format skins can be converted by the editor.
+
+Remove everything except the clothing. The final texture should contain **no face, no skin, and no hair**. Add useful metadata such as the name, profession, and tags before publishing.
+
+The source skin on the left should be cleaned down to clothing only, like the texture on the right:
 ![clothing](https://github.com/Luke100000/minecraft-comes-alive/assets/7905977/1af6c02a-f932-4391-a970-e4fc4ef847ed)
 
-## Create Hairstyle
-Similar as the clothing, but the final product needs to be a grayscale, rather bright image as it is tinted based on genes.
-I recommend deleting all non-hair, and then converting it to grayscale. Adjust brightness and contrast at the final step.
+## Create a hairstyle
 
-Your initial skin (left) should get cleaned up (center), then converted to black and white, with a tendency towards white (right image).
+Hair is tinted by MCA at runtime, so the final hairstyle should normally be grayscale and fairly bright.
+
+Remove everything except the hair, convert it to grayscale, then adjust the brightness and contrast. Avoid making the whole texture black because black pixels stay black when MCA applies the villager's hair color.
+
+The source skin on the left is cleaned to hair in the center, then converted to a bright grayscale texture on the right:
 ![hair](https://github.com/Luke100000/minecraft-comes-alive/assets/7905977/94dc7364-0181-470f-85bc-c028f9240da0)
 
-## Useful Tools
-* Left mouse-click to set a pixel
-* Right mouse-click to remove a pixel
-* Middle mouse or P to pick a color
-* F to fill-delete an entire region. Tune it with the slider on the bottom right.
-* Z or Y to undo a step
-* Hold the middle click or space to pan the viewport
-* Scroll the mouse wheel to zoom
+## Editor controls
 
-## Why logging in?
-You can browse and select assets without logging in, but for sharing stuff or liking content to add it to your personal collection requires authentication via Google. That avoids most spam without storing any sensitive user data.
+* Left click sets a pixel.
+* Right click removes a pixel.
+* Middle click or `P` picks a color.
+* `F` fill-deletes a region. The slider in the lower-right controls the tolerance.
+* `Z` or `Y` undoes a step.
+* Hold middle mouse or Space to pan.
+* Use the mouse wheel to zoom.
+
+## Signing in
+
+You can browse and use public library assets without signing in. Publishing, liking, and other account actions require authentication so uploads and personal collections can be associated with an account.
 
 ## Contact
 For copyright or account-related issues: conczin@gmail.com

@@ -1,70 +1,101 @@
-# Installing Minecraft Mods for Beginners
+# Installing MCA and Minecraft mods
 
-Installing Minecraft mods can seem daunting, but once you get the basics, it's relatively straightforward.
+The most important rule when installing MCA is to match both the **Minecraft version** and the **mod loader**. A mod built for a different Minecraft version or loader will not work correctly.
 
----
+# Minecraft 1.20.1
 
-## The Mod loader
-Forge and Fabric are two of the most popular mod loaders for Minecraft, but they are not interchangeable.
-I recommend Fabric, but in the end it depends on what mods you want and for what loaders they are compatible with.
+MCA is available for **Fabric** and **Forge** on Minecraft 1.20.1.
 
-## The Minecraft version
-The Minecraft version defines your set of available mods, make sure to pick a common one, for example:
-* 1.18.2
-* 1.19.2
-* 1.20.1
+For MCA **7.7.0 and newer on 1.20.1, Architectury API is no longer required**.
 
-The most recent version is usually a battlefield of incompatibilities, I suggest using the version before that.
+## Fabric 1.20.1
 
----
+Install:
 
-## Installing via the vanilla launcher.
+* Fabric Loader for Minecraft 1.20.1
+* Fabric API for Minecraft 1.20.1
+* the Fabric 1.20.1 build of MCA
 
-Maybe not the most convenient way to install mods, but definitely the one to understand modding better:
+Minecraft 1.20.1 uses Java 17.
 
-Download and run either
-* Forge installer from [Forge's website](https://files.minecraftforge.net/).
-* Fabric installer from [Fabric's website](https://fabricmc.net/).
+## Forge 1.20.1
 
-Then start the launcher and create a new profile. Profiles are their own folder to keep things clean and separated.
+Install:
 
-![image](https://github.com/user-attachments/assets/cc137b36-eafa-4ec7-adcb-a08d06be307a)
+* Forge for Minecraft 1.20.1
+* the Forge 1.20.1 build of MCA
 
-1) Select the just installed loader.
-2) Set a new directory where to save your profile, for example, in a new folder "Forge 1.20.1" in your Documents folder.
-3) It is also recommended to set the allocated memory under more options to around 6G.
+Architectury API is not required by MCA 7.7.0 and newer.
 
-![image](https://github.com/user-attachments/assets/874f7b25-3f51-480c-833d-af879cf8a1de)
+# Minecraft 1.21.1
 
-Start the profile once and close it again. You should now see data in your chosen profile folder.
+MCA is available for **Fabric** and **NeoForge** on Minecraft 1.21.1.
 
----
+Do not install a Forge build on NeoForge or a NeoForge build on Forge. Always use the MCA file made for your loader.
 
-## Adding mods
+## Fabric 1.21.1
 
-Now you can add mods (.jar files) to the `mods/` folder inside the profile folder.
+Install:
 
-The ONLY source for mods:
+* Fabric Loader for Minecraft 1.21.1
+* Fabric API for Minecraft 1.21.1
+* the Fabric 1.21.1 build of MCA
+
+## NeoForge 1.21.1
+
+Install:
+
+* NeoForge for Minecraft 1.21.1
+* the NeoForge 1.21.1 build of MCA
+
+Architectury API is not required on 1.21.1.
+
+Minecraft 1.21.1 uses Java 21.
+
+# Setting up a launcher profile
+
+If you use the vanilla launcher, install your chosen loader and create a separate profile for that Minecraft version and loader.
+
+Using a separate game directory keeps worlds, configs, mods, and logs from different modded profiles from being mixed together.
+
+![Minecraft launcher profile settings](https://github.com/user-attachments/assets/cc137b36-eafa-4ec7-adcb-a08d06be307a)
+
+Start the profile once before adding a large mod list. This creates the normal folders such as `mods`, `config`, and `logs`.
+
+# Adding mods
+
+Put mod `.jar` files in the profile's `mods` folder.
+
+Good places to get Minecraft mods are:
 
 * https://modrinth.com/mods
-* https://www.curseforge.com
+* https://www.curseforge.com/minecraft/mc-mods
 
-Do not download it from anywhere else. Mods are code, they are executable, don't execute stuff from unknown sources!
+Mods are executable code. Avoid unofficial download mirrors and make sure every file matches your Minecraft version and loader.
 
-### Dependencies
-Most mods require dependencies, read instructions carefully and install them as well. For example, MCA requires:
-* [Architectury API](https://modrinth.com/mod/architectury-api)
-* [Fabric API](https://modrinth.com/mod/fabric-api)
+# Troubleshooting
 
-### Version Matching
-Each mod is built for specific **Minecraft versions** and **Mod loaders**, make sure to match your profile!
+When MCA or another mod fails to start, first check that:
 
----
+1. Minecraft versions match.
+2. The loader matches the mod file.
+3. Required dependencies such as Fabric API are installed.
+4. You are using the Java version required by that Minecraft version.
 
-## Debugging
-In your profiles directory is a `logs/latest.txt`. This file contains information about what is happening in detail. ALWAYS append that file when asking others for help.
+The main game log is normally at:
 
----
+```text
+logs/latest.log
+```
 
-## Modrinth
-Once you are familiar with how things work under the hood, you can use more suited tools, such as the [Modrinth app](https://modrinth.com/app). It does most things for you. Do not skip the manual modding before, you will need that knowledge later on.
+If Minecraft creates a crash report, also check:
+
+```text
+crash-reports/
+```
+
+When asking for help, provide the full `latest.log` instead of only a screenshot of the final error message.
+
+# Launcher apps
+
+Apps such as the [Modrinth App](https://modrinth.com/app) can create isolated profiles and install dependencies for you. They are often easier once you understand that Minecraft version, loader, and mod versions still need to match.

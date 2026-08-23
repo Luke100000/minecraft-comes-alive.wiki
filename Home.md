@@ -1,109 +1,70 @@
 ![banner](https://user-images.githubusercontent.com/32977052/177333732-a3cbcb65-3dab-4cec-8d97-5957e668a3d3.png)
 
-# Welcome to the Minecraft Comes Alive wiki!
+# Welcome to the Minecraft Comes Alive wiki
 
-Minecraft Comes Alive (MCA) is a Minecraft mod that replaces Minecraft's villagers with normal player-like NPCs. It works in single player, LAN, and SMP. Villagers can be interacted with - you can talk to them, ask them to follow you, set their home, give them gifts, etc. Interacting with people builds relationships. Get your relationship high enough, and you will be able to marry someone. After getting married, you will be able to have children who will do many chores for you such as: Farming, Fishing, Woodcutting, Hunting, and Mining. Children will eventually grow up into adults. Adults can get married and have children of their own, and this cycle can repeat indefinitely!
+Minecraft Comes Alive (MCA) replaces vanilla villagers with player-like villagers who have names, personalities, relationships, families, genetics, clothing, hairstyles, and more.
 
-MCA Reborn is a rewrite of MCA for Minecraft 1.16.5 and upwards, featuring extended village management, villager genetics and various enhancements.
+This GitHub Wiki is mainly for technical information, configuration, resource packs, datapacks, and modding.
 
-This is a wiki for the 7.0.0+ of Minecraft Comes Alive, in no way we are correlated with the old wikia.
+## Useful pages
 
-# Community Fandom
-This GitHub Wiki is mainly used for more technical information, for everything else I will refer to the community fandom here:
+| Page | What it covers |
+| --- | --- |
+| [Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures) | Clothing, hairstyles, and custom eye textures |
+| [Skin Editor and Library](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) | Creating, previewing, and sharing clothing and hairstyles in game |
+| [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config) | MCA configuration options |
+| [Dialogues](https://github.com/Luke100000/minecraft-comes-alive/wiki/Dialogues) | Custom dialogue data |
+| [Gifts](https://github.com/Luke100000/minecraft-comes-alive/wiki/Gifts) | Custom gift values and gift data |
+| [Modding](https://github.com/Luke100000/minecraft-comes-alive/wiki/Modding) | Installing MCA and choosing the correct Minecraft version and loader |
+
+# Community wiki
+
+This GitHub Wiki focuses on technical documentation. For general gameplay information, the community wiki may also be useful:
 
 https://minecraft-comes-alive-reborn.fandom.com/wiki/Blueprint
 
-The fandom is not guaranteed to be up to date but should be fairly accurate.
+The community wiki is maintained separately and may not always match the latest MCA release.
 
 # FAQ
 
-**Q: Will MCA be backported to older versions?**
+**Q: Will MCA be backported to older Minecraft versions?**
 
-**A:** No, but your free to do it yourself
+**A:** Official development focuses on the versions maintained by the project. Use an MCA build made for your exact Minecraft version.
 
-**Q: When will the next update come out?**
+**Q: When will the next update be released?**
 
-**A:** It will come out when ready. Please be patient
+**A:** Updates are released when they are ready. Development builds and release information are posted through the normal MCA project channels.
 
-**Q: Can I suggest/submit things for the mod?**
+**Q: Can I suggest features or report bugs?**
 
-**A:** Yes. You can suggest and submit things on the appropriate channels on discord or use GitHub
+**A:** Yes. Use the MCA community channels for suggestions and [GitHub Issues](https://github.com/Luke100000/minecraft-comes-alive/issues) for reproducible bugs.
 
-**Q: Did you get permission to continue the mod from the original devs?**
+**Q: Does MCA support custom villager professions?**
 
-**A:** Yes, they are involved with it's continued development
+**A:** MCA can work with namespaced profession identifiers. Resource pack authors can also add profession-specific clothing. See [Custom Clothing](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Clothing).
 
-**Q: Will old features be adde to the mod, like destinies/monarch?**
+**Q: Does MCA work with mods that change villager trades?**
 
-**A:** Yes, but with a few adjustments and new features
+**A:** Usually, but compatibility depends on how the other mod changes villagers. Mods that replace or heavily rewrite villagers are more likely to conflict with MCA.
 
-**Q: Will MCA add its own professions in the future?**
+**Q: Where is the config file?**
 
-**A:** Yes
+**A:** MCA configuration files are inside the `config` folder of your Minecraft installation or launcher profile. See the [Config](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config) page for details.
 
-**Q: Will new buildings be added according to the new professions?**
+**Q: How do I marry another player?**
 
-**A:** Yes
+**A:** Use `/mca propose [player name]`. The other player can accept with `/mca accept [player name]`.
 
-**Q: Does MCA work with custom villager profession mods?**
+**Q: How do I expand a village?**
 
-**A:** Yes, but the villagers dont have profession specific skins
+**A:** Build near the village and register the new building with a Blueprint.
 
-**Q: Does MCA work with mods that change trades?**
+**Q: Can datapacks customize MCA?**
 
-**A:** Yes
+**A:** Yes. Several MCA systems are data driven. The technical pages in this wiki document the formats that are intended for pack authors.
 
-**Q: Where is the config file located?**
+# Compatibility
 
-**A:** Config folder inside your minecraft installation. For example: C:/Users/You/Appdata/Roaming/.minecraft/config  
-   For more info on how the config works, refer to the [Config Section](https://github.com/Luke100000/minecraft-comes-alive/wiki/Config)
+MCA works alongside many other mods, but mods that replace villagers, rewrite villager rendering, or heavily modify villager AI can conflict with it.
 
-**Q: How to marry another player?**
-
-**A:** Open chat and type: /mca propose [player name]. Then the other player has to open up chat and type /mca accept [player name]
-
-**Q: How to expand a village?**
-
-**A:** Build a building and register it using the blueprint near the existing border
-
-**Q: How can I marry 2 villagers?**
-
-**A:** Give them both matchmakers rings, but make sure there are no other villagers around
-
-**Q: How can I improve relationships between myself and villagers?**
-
-**A:** We have made villagers more complicated to interact with to make it more challenging. It’s good to interact with them at least once a day. Giving gifts also boosts their hearts. Don’t give them too many gifts as they will not be appreciated as much. Traits, personalities, and moods play a key factor in some situations as they can boost interactions or worsen, so keep that in mind when playing.
-
-**Q: Do regular villagers still exist?**
-
-**A:** Only on existing worlds
-
-**Q: Polygamy?**
-
-**A:** No. This would be hard to implement and could cause many bugs
-
-**Q: Do Datapacks that edit villages work?**
-
-**A:** Yes
-
-# Compability
-
-MCA is usually compatible with most mods, except when it comes to recognising items (e.g. gifting).
-
-Mods that also change how villagers work might cause issues. Please refer to the incompatible mods for known cases 
-
-**The following mods have the required resourcepacks included and are therefore fully compatible:**
-
-* [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
-* [Atmospheric](https://www.curseforge.com/minecraft/mc-mods/atmospheric)
-* [Autumity](https://www.curseforge.com/minecraft/mc-mods/autumnity)
-* [Berry Good](https://www.curseforge.com/minecraft/mc-mods/berry-good)
-* [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees)
-* [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental)
-* [Neopolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan)
-* [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic)
-
-**Known incompatibilities**
-
-* [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod) (Custom MCA player models will be disabled)
-* [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers) (Villagers get converted when placed down)
+If you find a reproducible compatibility problem, include your Minecraft version, MCA version, mod loader, full mod list, and `logs/latest.log` when reporting it.
