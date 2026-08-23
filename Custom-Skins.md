@@ -1,73 +1,35 @@
-# New Skin System
-MCA 7.0+ uses a new, layer-based skin system that allows combinations and genetics to work. The actual naked skin texture and most face parts are still hardcoded, but resource packs can extend clothes, hair, and eyes.
+# Custom Skins
 
-Eyes use their own tinting format. See [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures) for the file layout and examples.
+MCA builds villagers from separate texture layers instead of one complete player skin. This makes it possible to mix body skins, clothing, hairstyles, and eyes while still keeping genetics and villager customization working.
 
-Check out this example pack: https://github.com/Luke100000/minecraft-comes-alive/tree/1.19.2/example/skins
+If you are making a resource pack, start with the guide for the part you want to change:
 
-# Installation
+| Guide | What it covers |
+| --- | --- |
+| [Custom Clothing](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Clothing) | Clothes, professions, genders, zombie variants, and clothing JSON |
+| [Custom Hairstyles](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Hairstyles) | Tintable hair, overlays, hair style JSON, and layered hairstyles |
+| [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures) | Tintable eye masks, fixed pixels, eye colors, and eye JSON |
+| [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) | Creating and publishing clothing or hairstyles with MCA's in-game tools |
 
-The pack consists both of assets and data and thus needs to be installed both as a datapack (in the worlds data directory, or in the servers datapack folder) and as a resource pack.
+# What needs a datapack?
 
-# Clothing
-Adding clothes is easy. Inside your resource pack, make sure the following files exist:
-(as of 7.3.0 this file structure became optional, but it's recommended to stick to it)
+Clothing and hairstyles are registered by server-side JSON, so a normal custom pack for either of them has two parts:
 
-`assets/[yourNamespace]/skins/clothing/[type]/[gender]/[profession]/[nr].png`
-* `yourNamespace` is your pack id
-* `type` is either `normal` or `zombie`, and you should have both variants.
-* `gender` is either `male`, `female` or `neutral` if the clothes should be worn by both genders.
-* `profession` is the profession without a namespace, e.g. `armorer` or `none`
-* `nr` is a number, starting by 0
+* a **resource pack** containing the PNG textures
+* a **datapack** containing the JSON entries
 
-Skins are 64px by 64px Steve format files, only the clothes. The second layer is supported.
+For single player, put the resource pack in the normal `resourcepacks` folder and the datapack in the world's `datapacks` folder.
 
-And inside your datapack:
+For a server, the server needs the datapack and players need the matching resource pack.
 
-`data/[yourNamespace]/skins/clothing/[gender].json`
+Custom eyes are different. They are loaded from resource data and only need a resource pack.
 
-Gender is either male, female or neutral.
-The `.json` file contains a map of your skins, make sure the values match the textures available. Each skin can have additional settings.
+# Texture size
 
-## Settings
-* `count` if set, a bulk of similar clothes are loaded. `%d` in the key will be replaced by the increasing number, starting from 0. Bulk clothes will never overwrite individual clothes.
-* `profession` the full identifier of the profession this clothing is limited to, or null if it's neutral (default null)
-* `chance` the weight this clothing will appear (default 1)
-* `exclude` exclude this clothing from randomly choosing it as it might be a special clothing (e.g. baby clothes).
-* `temperature` an indicator of the target temperature, ranging between -2 (very cold) to 2 (very hot). Default is 0.
+Clothing and hair textures use normal 64x64 Minecraft skin layouts. Transparent pixels let the villager's lower layers show through. The outer skin layer is supported, so jackets, sleeves, hats, and similar details can use the normal second-layer areas of the Minecraft skin format.
 
-For example:
-```json
-{
-  "mca:skins/clothing/normal/female/none/%d.png": {
-    "count": 10,
-    "profession": "minecraft:none",
-    "chance": 0.85
-  },
-  "mca:skins/clothing/normal/female/armorer/%d.png": {
-    "count": 5,
-    "profession": "minecraft:armorer"
-  },
-  "mca:skins/clothing/normal/female/armorer/5.png": {
-    "profession": "minecraft:armorer",
-    "temperature": 2
-  }
-}
+Do not paint a complete player skin into a clothing or hairstyle texture. Each file should contain only the layer it is meant to add.
 
-```
+# Existing packs
 
-# Hair
-Hair is similar. Inside your resource pack, make sure the following files exist:
-
-`assets/[yourNamespace]/skins/hair/[gender]/[nr].png`
-`assets/[yourNamespace]/skins/hair/[gender]/[nr]_overlay.png` (optional)
-
-Hair is also a 64px by 64px file, the second layer is also supported. However, since hair color is multiplied onto it at runtime, hair should be black and white. The brightest part should be white, the darkest part gray (since black would always result in pitch black no matter the hair color).
-
-Optionally you can create a `[nr]_overlay.png` texture. This texture is drawn above the hair, without any hair color applied. Should be used for any accessories.
-
-And inside your datapack:
-
-`data/[yourNamespace]/skins/hair/[gender].json`
-
-Settings are the same as for clothing but lack profession.
+Older MCA packs may use older JSON examples or file layouts. The dedicated pages above document the current format used by the 1.21.1 codebase.
