@@ -1,4 +1,4 @@
-# Custom Skins
+# Custom Skin Textures
 
 MCA builds villagers from separate texture layers instead of one complete player skin. This makes it possible to mix body skins, clothing, hairstyles, and eyes while still keeping genetics and villager customization working.
 
@@ -9,7 +9,8 @@ If you are making a resource pack, start with the guide for the part you want to
 | [Custom Clothing](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Clothing) | Clothes, professions, genders, zombie variants, and clothing JSON |
 | [Custom Hairstyles](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Hairstyles) | Tintable hair, overlays, hair style JSON, and layered hairstyles |
 | [Custom Eye Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Eye-Textures) | Tintable eye masks, fixed pixels, eye colors, and eye JSON |
-| [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) | Creating and publishing clothing or hairstyles with MCA's in-game tools |
+
+If you would rather create and preview clothing or hairstyles in game, see [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor).
 
 # What needs a datapack?
 

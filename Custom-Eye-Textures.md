@@ -1,5 +1,7 @@
 # Custom Eye Textures
 
+[← Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures)
+
 > [!WARNING]
 > This eye texture format is not released yet. This page documents the upcoming format so resource pack authors can prepare for it. Details may still change before release.
 

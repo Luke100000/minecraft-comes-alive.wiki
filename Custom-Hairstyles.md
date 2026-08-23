@@ -1,5 +1,7 @@
 # Custom Hairstyles
 
+[← Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures)
+
 MCA tints hairstyle textures at runtime using the villager's hair color. One hairstyle can therefore work with black, brown, blond, red, dyed, or rainbow hair without needing separate PNG files for each color.
 
 # Quick setup
@@ -139,4 +141,3 @@ Each referenced PNG is tinted with the same hair color. Each one can also have i
 * Remember that hairstyles need both the resource pack and datapack sides installed.
 
 See [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) if you want to create, clean up, preview, and publish hairstyles from inside MCA.
-

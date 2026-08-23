@@ -1,5 +1,7 @@
 # Custom Clothing
 
+[← Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures)
+
 MCA clothing is a transparent 64x64 Minecraft skin layer drawn over the villager's body. Clothing can be shared by everyone or limited to a gender, profession, or special age group.
 
 # Quick setup
@@ -169,4 +171,3 @@ List each clothing entry explicitly instead.
 * Remember that clothing needs both the resource pack and datapack sides installed.
 
 See [Skin Editor](https://github.com/Luke100000/minecraft-comes-alive/wiki/Skin-Editor) if you would rather create and preview clothing with MCA's in-game editor.
-
