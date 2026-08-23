@@ -5,25 +5,28 @@
 > [!WARNING]
 > This eye texture format is not released yet. This page documents the upcoming format so resource pack authors can prepare for it. Details may still change before release.
 
-MCA can load custom villager eyes from resource packs. New eye textures can mark which pixels keep their original color and which pixels should use the villager's eye color.
+MCA can recolor selected pixels in a custom villager eye while leaving the rest of the PNG exactly as painted.
 
-Old eye textures without these markers are still supported, so existing resource packs do not need to be converted.
+The basic rule is simple:
+
+> Paint normal, untinted pixels normally at alpha `255`. Use alpha `254` only on iris pixels that MCA should recolor.
+
+There is no separate fixed-color alpha marker.
 
 # Quick setup
 
-For most resource packs, setup is only a few steps:
-
-1. Copy an existing marked eye texture or [download the 64x64 example template](images/custom-eye-template.png).
+1. Copy an existing MCA eye or [download the 64x64 example template](images/custom-eye-template.png).
 2. Put it at `assets/[yourNamespace]/skins/face/normal/my_eye.png`.
-3. Paint fixed pixels with alpha `253` and tintable iris pixels with alpha `254`.
-4. Add the texture to `assets/[yourNamespace]/eyes/normal.json`.
-5. Reload resource packs with `F3 + T` or restart the game.
+3. Leave fixed pixels at normal alpha `255`.
+4. Set tintable iris pixels to alpha `254` and use one RGB channel for their tone.
+5. Add the texture to `assets/[yourNamespace]/eyes/normal.json`.
+6. Reload resource packs with `F3 + T` or restart the game.
 
-That is enough for a normal custom eye. You do not need a datapack, separate textures for each eye color, or `tone_overrides`.
+That is enough for a normal custom eye. You do not need separate PNGs for blue, green, brown, or custom RGB eyes.
 
 # File structure
 
-Eyes only need a resource pack. A simple pack can look like this:
+A simple resource pack can look like this:
 
 ```
 assets/example/eyes/normal.json
@@ -32,7 +35,7 @@ assets/example/skins/face/normal/my_eye.png
 
 `example` is your resource pack namespace.
 
-The eye PNG is a normal 64x64 RGBA texture. Add it to `assets/example/eyes/normal.json` so MCA can select it:
+Add the eye to `assets/example/eyes/normal.json`:
 
 ```json
 {
@@ -45,29 +48,29 @@ The eye PNG is a normal 64x64 RGBA texture. Add it to `assets/example/eyes/norma
 
 Keep `replace` set to `false` if you only want to add eyes. Setting it to `true` replaces eyes loaded before this file.
 
-# The new eye format
+# Painting the PNG
 
-The alpha channel tells MCA what each pixel does:
+The eye PNG is a normal 64x64 RGBA texture. Alpha `254` is the only special pixel value used by the tint system.
 
 | Alpha | Meaning |
 | --- | --- |
 | `0` | Transparent |
-| `253` | Fixed color. MCA keeps the RGB color you painted |
-| `254` | Tintable eye color mask |
+| `254` | Tintable eye-color mask |
+| `255` | Normal fully opaque pixel; RGB stays as painted |
 
-Alpha `253` and `254` are markers. They render opaque, so they are not meant to make the eye slightly transparent.
+Other alpha values are ordinary transparency. They are not MCA markers.
 
-For a new eye texture, use `253` for things that should not change color, such as the sclera, pupil, eyelashes, or other fixed details. Use `254` for the iris pixels that should follow the villager's eye color.
+Use normal alpha `255` for the sclera, pupil, eyelashes, outlines, and any other pixels that should keep their painted RGB color. Use alpha `254` only where the villager's eye color should appear.
 
-Here is a real marked eye from MCA, enlarged so the pixels are easy to see:
+Here is a real MCA eye mask enlarged so the pixels are easy to see:
 
 ![A marked MCA eye texture enlarged with nearest-neighbor scaling](images/custom-eye-mask-example.png)
 
-The white, gray, and black parts are fixed pixels. The green pixels are tintable. The original working file is only 64x64 pixels: [open or download the template](images/custom-eye-template.png).
+The white, gray, and black parts are normal fixed pixels. The colored mask pixels are tintable. The original working file is only 64x64 pixels: [open or download the template](images/custom-eye-template.png).
 
 ## Tint mask colors
 
-Pixels with alpha `254` use one RGB channel to choose a tone:
+Every alpha `254` pixel uses exactly one RGB channel:
 
 | RGB channel | Tone |
 | --- | --- |
@@ -75,44 +78,62 @@ Pixels with alpha `254` use one RGB channel to choose a tone:
 | Green | Main eye color |
 | Blue | Highlight |
 
-Exactly one RGB channel must be above zero on a tintable pixel. The value of that channel controls the strength of the pixel from `1` to `255`.
+The value of that channel controls the mask strength from `1` to `255`. Do not mix two or three RGB channels on the same tintable pixel.
 
-Here is a real MCA eye that uses all three tint channels. The left side is the actual marked PNG. The right side is the same eye rendered with a blue eye color:
-
-![A real MCA eye showing its marked PNG beside the rendered blue eye](images/custom-eye-three-tone-example.png)
-
-In the marked PNG, red pixels become the shadow, green pixels become the main eye color, and blue pixels become the highlight. The white, gray, and black pixels are fixed and keep their painted color. This example comes from MCA's `female/0.png` eye and is only enlarged here so the pixels are easier to see.
-
-Some useful examples:
+Examples:
 
 | Pixel | RGBA value |
 | --- | --- |
-| Fixed off-white sclera | `254, 251, 249, 253` |
+| Fixed off-white sclera | `254, 251, 249, 255` |
 | Full shadow | `255, 0, 0, 254` |
 | Full main color | `0, 255, 0, 254` |
 | Full highlight | `0, 0, 255, 254` |
 | Half-strength main color | `0, 128, 0, 254` |
 | Transparent | `0, 0, 0, 0` |
 
-The PNG will look red, green, and blue in an image editor. That is normal. Those colors are masks, not the final eye color shown in game.
+The red, green, and blue mask colors are not the final colors shown in game. MCA replaces them with the selected eye-color tones at runtime.
 
-For example, a basic eye could use fixed off-white pixels for the sclera, green-channel pixels for most of the iris, red-channel pixels around the darker part of the iris, and one or two blue-channel pixels for highlights.
+![A real MCA eye showing its marked PNG beside the rendered blue eye](images/custom-eye-three-tone-example.png)
 
-You do not need to make separate textures for blue, green, brown, or custom RGB eyes. MCA applies the selected eye color at runtime.
-
-The same marked texture can therefore appear with completely different eye colors:
+The same texture can therefore be rendered with very different eye colors:
 
 ![The same eye texture rendered as blue, green, and brown eyes](images/custom-eye-color-examples.png)
 
-# How the three tones are colored
+# Where the eye color comes from
 
-For normal eye colors, MCA creates the three tones automatically:
+The PNG controls the eye's shape, fixed artwork, and tint shading. The actual eye color comes from the villager.
 
-* Primary uses the selected eye color as-is.
-* Shadow is roughly half as bright.
-* Highlight is halfway between the selected color and white.
+For a normal villager, MCA uses the villager's genetic or selected eye color. If the villager has Heterochromia, MCA applies the same mask separately using the villager's left and right eye colors.
+
+The texture itself does not define a hard-coded heterochromia pair. A resource pack therefore cannot make one PNG always mean, for example, “blue left eye and green right eye.” Those colors belong to the villager, not the texture.
+
+For each selected eye color, MCA creates three tones automatically:
+
+* Main uses the selected color as-is.
+* Shadow is darker.
+* Highlight is lighter, toward white.
 
 This works with arbitrary RGB colors, including colors chosen in the villager editor.
+
+# Fully fixed-color eyes
+
+If an entire eye should always keep its painted colors and has no tintable pixels at all, register it with `"fixed_color": true`:
+
+```json
+{
+  "replace": false,
+  "textures": [
+    {
+      "id": "example:skins/face/normal/fixed_eye.png",
+      "fixed_color": true
+    }
+  ]
+}
+```
+
+Paint that PNG normally. It does not need any alpha `254` pixels.
+
+You do not need `fixed_color` for an ordinary tintable eye. Normal alpha `255` pixels in a tintable eye already keep their painted colors.
 
 # Gender-specific eyes
 
@@ -136,13 +157,11 @@ If an eye should only be available to one gender, use an object instead of a pla
 
 Valid values are `female`, `male`, and `neutral`. You can also leave `gender` out if the eye should be available normally.
 
-# Custom tone overrides
+# Advanced: custom tone overrides
 
-Most resource packs do not need this section.
+Most resource packs do not need `tone_overrides`.
 
-`tone_overrides` lets one exact selected eye color use custom shadow, primary, and highlight colors instead of the automatic three-tone calculation. MCA uses this for some older eye palettes where the original colors do not follow the normal formula.
-
-Example:
+It lets one exact selected eye color use custom shadow, main, and highlight colors instead of MCA's automatic three-tone calculation. MCA uses this for some built-in palettes whose original shading does not follow the normal formula.
 
 ```json
 {
@@ -162,24 +181,23 @@ Example:
 }
 ```
 
-The key, in this case `#53351d`, is the exact eye color selected by the villager. If the selected color does not have an override, MCA uses the normal automatic tones.
+The key, here `#53351d`, is the exact eye color selected by the villager. If that selected color has no override, MCA uses the normal automatic tones.
 
-All colors must use `#RRGGBB` format, and each override needs `shadow`, `primary`, and `highlight`.
+All colors use `#RRGGBB` format, and each override needs `shadow`, `primary`, and `highlight`.
 
-# Old eye textures
+# Existing resource-pack eyes
 
-If a PNG has no alpha `253` or `254` pixels, MCA treats it as an old-style eye texture.
+Existing eye textures are still supported.
 
-The old system guesses the material from the painted colors. Bright neutral pixels are treated as sclera, very dark pixels as details, and the remaining colored pixels as the tintable iris. This keeps older resource packs working, but it can be ambiguous when a pale iris pixel looks similar to the sclera.
+If a PNG has no alpha `254` pixels and is not registered with `"fixed_color": true`, MCA treats it as an old-style eye texture. The legacy system guesses the sclera, iris, and details from the painted colors.
 
-For new textures, the explicit `253` and `254` format is recommended because you decide exactly which pixels can be tinted.
-
-Alpha `1` is not a special eye marker. Do not rely on it for new textures.
+That compatibility path is useful for existing packs, but the guess can be ambiguous. New tintable eyes should use the explicit alpha `254` mask instead.
 
 # Common mistakes
 
-* Do not use two RGB channels at the same time on an alpha `254` pixel. A tint mask pixel must be red, green, or blue channel based, not a mixture.
-* Do not use alpha `255` for a pixel that should change eye color in a marked texture. Use alpha `254` and one mask channel.
-* Do not use `tone_overrides` for every possible color. The normal three-tone system already works with arbitrary RGB colors.
+* Use alpha `254` only for pixels MCA should recolor.
+* Use exactly one RGB channel on each alpha `254` pixel.
+* Leave ordinary fixed pixels at normal alpha `255`.
+* Do not create separate eye PNGs just for different eye colors; MCA supplies the color at runtime.
+* Use `"fixed_color": true` only when the entire eye should ignore villager eye colors.
 * Use `"replace": false` unless you intentionally want to replace the existing eye list.
-* If an old unmarked eye already works, you can leave it alone. Convert it only if you want explicit control over which pixels are tinted.
