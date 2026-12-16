@@ -1,16 +1,28 @@
 [← Custom Skin Textures](https://github.com/Luke100000/minecraft-comes-alive/wiki/Custom-Skin-Textures)
 
+- To repaint a built-in eye, put your PNG at the original path in a resource pack. For example, `assets/mca/skins/face/normal/0.png` replaces style `0` without a datapack.
+- To [add a style to the picker](#add-an-eye), put the PNG in a resource pack and register it in a datapack.
+- To give a villager two eye colors, use [tintable irises](#paint-the-eye) and enable Heterochromia in the editor. You can choose each color separately with one PNG.
+- To change the artwork when Heterochromia is active, add an [optional `_hetero.png`](#artwork-for-heterochromia) beside the original PNG.
+
 ## Artwork for Heterochromia
 
-> **Version requirement:** Custom `_hetero.png` artwork requires MCA Reborn 7.8.2 or newer for Minecraft 1.21.1. As of this update, 7.8.2 is not released and this feature is not available on the 26.x branches.
+The optional `_hetero.png` file works from these MCA Reborn releases onward:
+
+| Minecraft | First MCA Reborn release with alternate artwork |
+| --- | --- |
+| 1.21.1 | [7.8.2](https://github.com/Luke100000/minecraft-comes-alive/releases/tag/7.8.2%2B1.21.1) |
+| 26.1.2 | [8.2.2](https://github.com/Luke100000/minecraft-comes-alive/releases/tag/8.2.2%2B26.1.2) |
+| 26.2 | [8.2.2](https://github.com/Luke100000/minecraft-comes-alive/releases/tag/8.2.2%2B26.2) |
+| 26.3 | [8.2.2](https://github.com/Luke100000/minecraft-comes-alive/releases/tag/8.2.2%2B26.3) |
 
 Add one PNG to your resource pack to give characters with Heterochromia one amber eye and one blue eye.
 
 1. Copy the full eye texture from `assets/mca/skins/face/normal/0.png`, including the whites and outlines. Save the copy in the same folder as `0_hetero.png`.
-2. On the 64×64 image, paint pixels (10, 13) and (10, 14) amber, and (13, 13) and (13, 14) blue. Count from 0 at the top left. Set alpha to `255` to keep your colors and shading.
+2. On the 64×64 image, paint pixels (10, 13) and (10, 14) amber, and (13, 13) and (13, 14) blue. Count from 0 at the top left. Set alpha to `255` on those four pixels to keep the colors you painted.
 3. Leave `0_hetero.png` out of the datapack. Press `F3 + T` to reload your resource pack, then toggle Heterochromia in the villager editor with the original style selected.
 
-With the trait on, you’ll see amber and blue. With it off or the alternate file missing, you’ll see the original artwork.
+With Heterochromia on, face the villager. You’ll see amber on your left (the villager’s right eye) and blue on your right (the villager’s left eye). If you turn the trait off or remove the alternate file, you’ll see the original artwork.
 
 For another eye style, insert `_hetero` before `.png` and keep the same namespace and folder.
 
@@ -18,14 +30,6 @@ For another eye style, insert `_hetero` before `.png` and keep the same namespac
 | --- | --- |
 | `mca:skins/face/normal/0.png` | `assets/mca/skins/face/normal/0_hetero.png` |
 | `example:skins/face/normal/my_eye.png` | `assets/example/skins/face/normal/my_eye_hetero.png` |
-
-If you just want two different eye colors, use tintable markers on both irises. Add Heterochromia in the villager editor and choose the left and right colors separately. You only need one PNG for this.
-
-## Other ways to customize eyes
-
-**Repainting an existing eye?** Put your PNG in a resource pack at the same path as the original. For example, `assets/mca/skins/face/normal/0.png` replaces one of MCA’s built-in eyes. You don’t need a datapack for this.
-
-**Adding a new eye to the picker?** You’ll need a resource pack for the PNG and a datapack to tell MCA which texture to use. Follow the steps below.
 
 ## Add an eye
 
@@ -37,7 +41,7 @@ If you just want two different eye colors, use tintable markers on both irises. 
    | Resource pack | `assets/example/skins/face/normal/my_eye.png` |
    | Datapack | `data/example/skins/eyes/normal.json` |
 
-3. Paste this into `normal.json`:
+3. Paste this into `normal.json`. The ID uses the namespace followed by `:` and the path starting at `skins/face/`. Keep the `.png` extension and omit `assets/example/`:
 
    ```json
    {
@@ -151,15 +155,16 @@ For example, to clear MCA’s neutral list while keeping its male and female lis
 }
 ```
 
-The server controls which eyes are available and which are disabled. Removing an eye can change the style saved on villagers who used it. If there are no eligible eyes, MCA can fall back to a built-in eye.
+The server controls which eyes are available and which are disabled. Removing an eye can change the style saved on villagers who used it. If disabling styles leaves a gender without a natural choice, MCA can keep a compatible style from the list. If it can’t find one, it uses `mca:skins/face/normal/0.png`.
 
 ## Troubleshooting
 
 | Problem | What to check |
 | --- | --- |
-| My eye isn’t in the picker. | Check the category, the server’s enabled datapacks and the JSON. Run `/reload` after changing the list. |
+| My eye isn’t in the picker. | Select **All styles**. Check that the server has enabled the datapack and that the eye ID isn’t in `disabledEyeTextures`. Run `/reload` after editing the JSON. |
 | The eye is listed but the texture is missing. | Check that the part before `:` matches the folder under `assets/` and that the rest matches the PNG path, including `.png`. Reload with `F3 + T`. |
 | The iris stays green or doesn’t change color. | Reopen the eye texture from your resource pack. Check that alpha is exactly `254` and only one RGB channel is above zero. MCA leaves pixels with mixed channels as painted. |
+| The two iris colors look swapped. | Left and right refer to the villager. MCA splits the visible artwork down the middle, so check for stray pixels on either side. |
 | My artwork changes color unexpectedly. | Check the alpha value on those pixels. Use `255` for solid colors you want to keep. |
 
 ### Why do I still see the original eyes?
